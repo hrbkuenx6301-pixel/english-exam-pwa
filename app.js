@@ -103,9 +103,9 @@ function escapeHtml(s=""){
 
 async function loadData(){
   const [c,q,a]=await Promise.all([
-    fetch("./data/catalog.json").then(r=>r.json()),
-    fetch("./data/questions.json").then(r=>r.json()),
-    fetch("./data/answers.json").then(r=>r.json())
+    fetch("./catalog.json").then(r=>r.json()),
+    fetch("./questions.json").then(r=>r.json()),
+    fetch("./answers.json").then(r=>r.json())
   ]);
   state.catalog=c;state.questions=q.questions;
   state.qmap=new Map(state.questions.map(x=>[x.id,x]));
