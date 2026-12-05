@@ -1,0 +1,381 @@
+{
+  "schema_version": "english_webapp_catalog_v1.0",
+  "subject": "영어",
+  "created_from": {
+    "official_db": "2025_2026_9급_영어_DB_v1.2_샘플검증완료.json",
+    "generated_samples": "2025_2026_9급_영어_14단계_샘플유사도검증_최종12문항_v1.0.json"
+  },
+  "counts": {
+    "official_questions": 80,
+    "generated_questions": 12,
+    "total_questions": 92,
+    "official_exam_sets": 4,
+    "generated_sets": 1,
+    "type_drill_sets": 12
+  },
+  "exam_sets": [
+    {
+      "set_id": "2025-national-english",
+      "title": "2025 국가직 9급 영어",
+      "source_kind": "official",
+      "year": 2025,
+      "exam": "국가직 9급",
+      "booklet": "나책형",
+      "question_ids": [
+        "2025-national-english-01",
+        "2025-national-english-02",
+        "2025-national-english-03",
+        "2025-national-english-04",
+        "2025-national-english-05",
+        "2025-national-english-06",
+        "2025-national-english-07",
+        "2025-national-english-08",
+        "2025-national-english-09",
+        "2025-national-english-10",
+        "2025-national-english-11",
+        "2025-national-english-12",
+        "2025-national-english-13",
+        "2025-national-english-14",
+        "2025-national-english-15",
+        "2025-national-english-16",
+        "2025-national-english-17",
+        "2025-national-english-18",
+        "2025-national-english-19",
+        "2025-national-english-20"
+      ],
+      "question_count": 20,
+      "mode_support": [
+        "review",
+        "mock"
+      ],
+      "default_order": "fixed"
+    },
+    {
+      "set_id": "2025-local-english",
+      "title": "2025 지방직 9급 영어",
+      "source_kind": "official",
+      "year": 2025,
+      "exam": "지방직 9급",
+      "booklet": "B책형",
+      "question_ids": [
+        "2025-local-english-01",
+        "2025-local-english-02",
+        "2025-local-english-03",
+        "2025-local-english-04",
+        "2025-local-english-05",
+        "2025-local-english-06",
+        "2025-local-english-07",
+        "2025-local-english-08",
+        "2025-local-english-09",
+        "2025-local-english-10",
+        "2025-local-english-11",
+        "2025-local-english-12",
+        "2025-local-english-13",
+        "2025-local-english-14",
+        "2025-local-english-15",
+        "2025-local-english-16",
+        "2025-local-english-17",
+        "2025-local-english-18",
+        "2025-local-english-19",
+        "2025-local-english-20"
+      ],
+      "question_count": 20,
+      "mode_support": [
+        "review",
+        "mock"
+      ],
+      "default_order": "fixed"
+    },
+    {
+      "set_id": "2026-national-english",
+      "title": "2026 국가직 9급 영어",
+      "source_kind": "official",
+      "year": 2026,
+      "exam": "국가직 9급",
+      "booklet": "가책형",
+      "question_ids": [
+        "2026-national-english-01",
+        "2026-national-english-02",
+        "2026-national-english-03",
+        "2026-national-english-04",
+        "2026-national-english-05",
+        "2026-national-english-06",
+        "2026-national-english-07",
+        "2026-national-english-08",
+        "2026-national-english-09",
+        "2026-national-english-10",
+        "2026-national-english-11",
+        "2026-national-english-12",
+        "2026-national-english-13",
+        "2026-national-english-14",
+        "2026-national-english-15",
+        "2026-national-english-16",
+        "2026-national-english-17",
+        "2026-national-english-18",
+        "2026-national-english-19",
+        "2026-national-english-20"
+      ],
+      "question_count": 20,
+      "mode_support": [
+        "review",
+        "mock"
+      ],
+      "default_order": "fixed"
+    },
+    {
+      "set_id": "2026-local-english",
+      "title": "2026 지방직 9급 영어",
+      "source_kind": "official",
+      "year": 2026,
+      "exam": "지방직 9급",
+      "booklet": "D책형",
+      "question_ids": [
+        "2026-local-english-01",
+        "2026-local-english-02",
+        "2026-local-english-03",
+        "2026-local-english-04",
+        "2026-local-english-05",
+        "2026-local-english-06",
+        "2026-local-english-07",
+        "2026-local-english-08",
+        "2026-local-english-09",
+        "2026-local-english-10",
+        "2026-local-english-11",
+        "2026-local-english-12",
+        "2026-local-english-13",
+        "2026-local-english-14",
+        "2026-local-english-15",
+        "2026-local-english-16",
+        "2026-local-english-17",
+        "2026-local-english-18",
+        "2026-local-english-19",
+        "2026-local-english-20"
+      ],
+      "question_count": 20,
+      "mode_support": [
+        "review",
+        "mock"
+      ],
+      "default_order": "fixed"
+    },
+    {
+      "set_id": "generated-stage14-samples",
+      "title": "2025-2026 기출 스타일 검증 샘플 12문항",
+      "source_kind": "generated",
+      "year": null,
+      "exam": "기출 유사문제",
+      "booklet": null,
+      "question_ids": [
+        "gen-stage13-vocab-01",
+        "gen-stage13-grammar-01",
+        "gen-stage13-conv-01",
+        "gen-stage13-title-01",
+        "gen-stage13-purpose-01",
+        "gen-stage13-match-01",
+        "gen-stage13-mismatch-01",
+        "gen-stage13-topic-01",
+        "gen-stage13-insert-01",
+        "gen-stage13-irrelevant-01",
+        "gen-stage13-order-01",
+        "gen-stage13-blank-01"
+      ],
+      "question_count": 12,
+      "mode_support": [
+        "review",
+        "mock",
+        "drill"
+      ],
+      "default_order": "fixed"
+    }
+  ],
+  "type_drill_sets": [
+    {
+      "drill_id": "type-1bc7eb3d",
+      "title": "내용불일치 유형",
+      "question_type": "내용불일치",
+      "question_ids": [
+        "2025-national-english-07",
+        "2025-national-english-14",
+        "2025-local-english-12",
+        "2026-national-english-11",
+        "2026-local-english-11",
+        "2026-local-english-12",
+        "gen-stage13-mismatch-01"
+      ],
+      "question_count": 7
+    },
+    {
+      "drill_id": "type-c775b217",
+      "title": "내용일치 유형",
+      "question_type": "내용일치",
+      "question_ids": [
+        "2025-national-english-15",
+        "2025-local-english-07",
+        "2025-local-english-11",
+        "2026-national-english-07",
+        "2026-national-english-12",
+        "2026-local-english-07",
+        "gen-stage13-match-01"
+      ],
+      "question_count": 7
+    },
+    {
+      "drill_id": "type-107be42c",
+      "title": "목적 유형",
+      "question_type": "목적",
+      "question_ids": [
+        "2025-national-english-09",
+        "2025-national-english-11",
+        "2025-local-english-09",
+        "2025-local-english-10",
+        "2026-national-english-08",
+        "2026-national-english-10",
+        "2026-local-english-08",
+        "2026-local-english-10",
+        "gen-stage13-purpose-01"
+      ],
+      "question_count": 9
+    },
+    {
+      "drill_id": "type-b8aebe6c",
+      "title": "무관한 문장 유형",
+      "question_type": "무관한 문장",
+      "question_ids": [
+        "2025-national-english-17",
+        "2025-local-english-18",
+        "2026-national-english-17",
+        "2026-local-english-18",
+        "gen-stage13-irrelevant-01"
+      ],
+      "question_count": 5
+    },
+    {
+      "drill_id": "type-0838b5f1",
+      "title": "문법 유형",
+      "question_type": "문법",
+      "question_ids": [
+        "2025-national-english-03",
+        "2025-national-english-12",
+        "2025-national-english-13",
+        "2025-local-english-03",
+        "2025-local-english-13",
+        "2025-local-english-14",
+        "2026-national-english-03",
+        "2026-national-english-13",
+        "2026-national-english-14",
+        "2026-local-english-03",
+        "2026-local-english-13",
+        "2026-local-english-14",
+        "gen-stage13-grammar-01"
+      ],
+      "question_count": 13
+    },
+    {
+      "drill_id": "type-5fedaaad",
+      "title": "문장삽입 유형",
+      "question_type": "문장삽입",
+      "question_ids": [
+        "2025-national-english-16",
+        "2025-local-english-17",
+        "2026-national-english-16",
+        "2026-local-english-17",
+        "gen-stage13-insert-01"
+      ],
+      "question_count": 5
+    },
+    {
+      "drill_id": "type-759f762a",
+      "title": "빈칸 유형",
+      "question_type": "빈칸",
+      "question_ids": [
+        "2025-national-english-19",
+        "2025-national-english-20",
+        "2025-local-english-19",
+        "2025-local-english-20",
+        "2026-national-english-19",
+        "2026-national-english-20",
+        "2026-local-english-19",
+        "2026-local-english-20",
+        "gen-stage13-blank-01"
+      ],
+      "question_count": 9
+    },
+    {
+      "drill_id": "type-71b52e68",
+      "title": "생활영어 유형",
+      "question_type": "생활영어",
+      "question_ids": [
+        "2025-national-english-04",
+        "2025-national-english-05",
+        "2025-local-english-04",
+        "2025-local-english-05",
+        "2026-national-english-04",
+        "2026-national-english-05",
+        "2026-local-english-04",
+        "2026-local-english-05",
+        "gen-stage13-conv-01"
+      ],
+      "question_count": 9
+    },
+    {
+      "drill_id": "type-cfafca14",
+      "title": "순서배열 유형",
+      "question_type": "순서배열",
+      "question_ids": [
+        "2025-national-english-18",
+        "2025-local-english-16",
+        "2026-national-english-18",
+        "2026-local-english-16",
+        "gen-stage13-order-01"
+      ],
+      "question_count": 5
+    },
+    {
+      "drill_id": "type-ba54d0f0",
+      "title": "어휘 유형",
+      "question_type": "어휘",
+      "question_ids": [
+        "2025-national-english-01",
+        "2025-national-english-02",
+        "2025-national-english-08",
+        "2025-local-english-01",
+        "2025-local-english-02",
+        "2025-local-english-08",
+        "2026-national-english-01",
+        "2026-national-english-02",
+        "2026-national-english-09",
+        "2026-local-english-01",
+        "2026-local-english-02",
+        "2026-local-english-09",
+        "gen-stage13-vocab-01"
+      ],
+      "question_count": 13
+    },
+    {
+      "drill_id": "type-078b3a1b",
+      "title": "제목 유형",
+      "question_type": "제목",
+      "question_ids": [
+        "2025-national-english-06",
+        "2025-local-english-06",
+        "2026-national-english-06",
+        "2026-local-english-06",
+        "gen-stage13-title-01"
+      ],
+      "question_count": 5
+    },
+    {
+      "drill_id": "type-0fa1d7b4",
+      "title": "주제 유형",
+      "question_type": "주제",
+      "question_ids": [
+        "2025-national-english-10",
+        "2025-local-english-15",
+        "2026-national-english-15",
+        "2026-local-english-15",
+        "gen-stage13-topic-01"
+      ],
+      "question_count": 5
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="color-scheme" content="light dark" />
+  <title>9급 영어 기출 분석 학습기</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button id="homeBtn" class="icon-btn" aria-label="홈">⌂</button>
+      <div>
+        <div class="eyebrow">2025·2026 9급 영어</div>
+        <h1 id="pageTitle">기출 분석 학습기</h1>
+      </div>
+      <button id="themeBtn" class="icon-btn" aria-label="테마 전환">◐</button>
+    </header>
+
+    <main id="main" class="shell">
+      <section id="homeView" class="view active">
+        <div class="hero card">
+          <div>
+            <span class="pill">92문항 DB</span>
+            <h2>문제를 풀고, 어디서 막혔는지 기록한다.</h2>
+            <p>정답률만 보지 않고 첫 답 선택시간, 재방문, 답 변경, 확신도까지 함께 분석합니다.</p>
+          </div>
+          <div class="hero-stat">
+            <strong>17/17</strong>
+            <span>분석 설계 완료</span>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <h2>실전 세트</h2>
+            <p>실제 기출 4세트와 검증 샘플 세트</p>
+          </div>
+        </div>
+        <div id="examSets" class="card-grid"></div>
+
+        <div class="section-head">
+          <div>
+            <h2>유형별 훈련</h2>
+            <p>약한 유형만 따로 반복할 수 있습니다.</p>
+          </div>
+        </div>
+        <div id="drillSets" class="chip-grid"></div>
+
+        <div class="section-head">
+          <div>
+            <h2>학습 분석</h2>
+            <p>누적 풀이기록을 기반으로 개인 기준선을 만듭니다.</p>
+          </div>
+        </div>
+        <div class="actions-row">
+          <button id="openAnalyticsBtn" class="btn primary">분석 대시보드</button>
+          <button id="exportBtn" class="btn">기록 내보내기</button>
+          <button id="clearBtn" class="btn danger ghost">기록 초기화</button>
+        </div>
+      </section>
+
+      <section id="setupView" class="view">
+        <div class="card setup-card">
+          <button id="setupBackBtn" class="text-btn">← 돌아가기</button>
+          <div class="setup-title">
+            <span id="setupKind" class="pill">세트</span>
+            <h2 id="setupTitle">학습 설정</h2>
+            <p id="setupMeta"></p>
+          </div>
+          <div class="mode-grid">
+            <label class="mode-card">
+              <input type="radio" name="mode" value="mock" checked />
+              <span>
+                <strong>모의고사</strong>
+                <small>정답·해설은 제출 후 확인</small>
+              </span>
+            </label>
+            <label class="mode-card">
+              <input type="radio" name="mode" value="review" />
+              <span>
+                <strong>회독</strong>
+                <small>문제별 판단 기록 중심</small>
+              </span>
+            </label>
+            <label class="mode-card">
+              <input type="radio" name="mode" value="drill" />
+              <span>
+                <strong>유형 훈련</strong>
+                <small>해당 유형 문제만 집중</small>
+              </span>
+            </label>
+          </div>
+          <label class="toggle-row">
+            <input id="judgmentToggle" type="checkbox" checked />
+            <span>선지별 O·△·X 판단 기능 사용</span>
+          </label>
+          <button id="startBtn" class="btn primary large">시작</button>
+        </div>
+      </section>
+
+      <section id="quizView" class="view">
+        <div class="quiz-layout">
+          <aside class="sidebar card">
+            <div class="session-summary">
+              <span id="setLabel" class="pill">세트</span>
+              <strong id="sessionTimer">00:00</strong>
+              <small>foreground 시간</small>
+            </div>
+            <div id="questionNav" class="question-nav"></div>
+            <button id="submitBtn" class="btn primary">제출·채점</button>
+            <button id="exitBtn" class="btn ghost">학습 종료</button>
+          </aside>
+
+          <section class="question-card card">
+            <div class="question-head">
+              <div>
+                <span id="qNumber" class="q-number">1</span>
+                <span id="qType" class="pill muted">유형</span>
+              </div>
+              <div class="q-time">
+                <span>현재 문제</span>
+                <strong id="questionTimer">00:00</strong>
+              </div>
+            </div>
+
+            <h2 id="qStem" class="stem"></h2>
+            <div id="givenSentenceBox" class="given-sentence hidden"></div>
+            <div id="qPassage" class="passage"></div>
+            <div id="qOptions" class="options"></div>
+
+            <div class="confidence-box">
+              <span>확신도</span>
+              <div class="segmented" id="confidenceBtns">
+                <button data-confidence="confident">확신</button>
+                <button data-confidence="unsure">애매</button>
+                <button data-confidence="guess">찍음</button>
+              </div>
+            </div>
+
+            <div class="quiz-footer">
+              <button id="prevBtn" class="btn">이전</button>
+              <button id="nextBtn" class="btn primary">다음</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="resultView" class="view">
+        <div class="result-hero card">
+          <div>
+            <span class="pill">채점 완료</span>
+            <h2 id="scoreTitle">0 / 20</h2>
+            <p id="scoreMeta"></p>
+          </div>
+          <div class="score-ring" id="scoreRing"><span id="scorePercent">0%</span></div>
+        </div>
+
+        <div id="resultStats" class="stats-grid"></div>
+
+        <div class="section-head">
+          <div>
+            <h2>문항별 결과</h2>
+            <p>틀린 문제와 느린 문제를 바로 확인할 수 있습니다.</p>
+          </div>
+          <div class="segmented compact" id="resultFilter">
+            <button data-filter="all" class="active">전체</button>
+            <button data-filter="wrong">오답</button>
+            <button data-filter="risk">위험 정답</button>
+          </div>
+        </div>
+        <div id="resultList" class="result-list"></div>
+        <div class="actions-row">
+          <button id="resultHomeBtn" class="btn">홈</button>
+          <button id="resultAnalyticsBtn" class="btn primary">분석 보기</button>
+        </div>
+      </section>
+
+      <section id="analyticsView" class="view">
+        <div class="section-head">
+          <div>
+            <span class="pill">개인화 분석</span>
+            <h2>어디에서 왜 막혔는지</h2>
+            <p>표본이 적은 유형은 성급하게 느림 판정을 하지 않습니다.</p>
+          </div>
+          <button id="analyticsHomeBtn" class="btn">홈</button>
+        </div>
+
+        <div id="analyticsSummary" class="stats-grid"></div>
+
+        <div class="analytics-grid">
+          <div class="card">
+            <div class="card-title">
+              <h3>복습 우선 문제</h3>
+              <small>오답·느림·재방문·확신도를 함께 반영</small>
+            </div>
+            <div id="priorityList" class="priority-list"></div>
+          </div>
+          <div class="card">
+            <div class="card-title">
+              <h3>유형별 분석</h3>
+              <small>누적 시도 기준</small>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>유형</th><th>시도</th><th>정답률</th><th>중앙시간</th><th>재방문</th><th>답변경</th><th>상태</th>
+                  </tr>
+                </thead>
+                <tbody id="typeTable"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">
+            <h3>진단 메모</h3>
+            <small>현재 데이터에서 확인되는 패턴</small>
+          </div>
+          <div id="diagnosisList" class="diagnosis-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

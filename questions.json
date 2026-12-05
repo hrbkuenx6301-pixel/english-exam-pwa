@@ -1,0 +1,4239 @@
+{
+  "schema_version": "english_webapp_questions_v1.0",
+  "subject": "영어",
+  "question_count": 92,
+  "questions": [
+    {
+      "id": "2025-national-english-01",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 1,
+      "booklet": "나책형",
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "All international travelers must carry acceptable ___________ when entering Canada. For example, a passport is the only reliable and universally accepted document when traveling abroad.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "currency"
+        },
+        {
+          "no": 2,
+          "text": "identification"
+        },
+        {
+          "no": 3,
+          "text": "insurance"
+        },
+        {
+          "no": 4,
+          "text": "luggage"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-02",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 2,
+      "booklet": "나책형",
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "We are polluting the oceans, killing the fish and thereby _____________ ourselves of invaluable food supply.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "depriving"
+        },
+        {
+          "no": 2,
+          "text": "informing"
+        },
+        {
+          "no": 3,
+          "text": "accusing"
+        },
+        {
+          "no": 4,
+          "text": "curing"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-03",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 3,
+      "booklet": "나책형",
+      "question_type": "문법",
+      "question_subtype": "문장완성형 어법",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Whitworths, a retailer offering online grocery shopping, says it has discovered that some staff members who are paid a salary _____________ paid enough in recent years.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "may not have been"
+        },
+        {
+          "no": 2,
+          "text": "should not have"
+        },
+        {
+          "no": 3,
+          "text": "would not be"
+        },
+        {
+          "no": 4,
+          "text": "will not be"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "문장완성형 어법",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-04",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 4,
+      "booklet": "나책형",
+      "question_type": "생활영어",
+      "question_subtype": "메신저 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Alex Brown (10:10 am): Hello. Do you remember we have a meeting with the city hall staff this afternoon?\nCathy Miller (10:11 am): Is it today? Isn't it tomorrow?\nAlex Brown (10:11 am): I'll check my calendar.\nAlex Brown (10:13 am): I'm sorry, I was mistaken. The meeting is at 2 pm tomorrow.\nCathy Miller (10:13 am): Yes, that's right.\nAlex Brown (10:15 am): You know we don't have to go to city hall for the meeting, right?\nCathy Miller (10:16 am): ______________________________________. It's sometimes more convenient.\nAlex Brown (10:19 am): I agree. Please share the meeting URL. Also, could you send me the ID and password?\nCathy Miller (10:19 am): Sure, I'll share them via email and text.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Yes, it's an online meeting"
+        },
+        {
+          "no": 2,
+          "text": "Yes, be sure to reply to the email"
+        },
+        {
+          "no": 3,
+          "text": "No, I didn't receive your text message"
+        },
+        {
+          "no": 4,
+          "text": "No, I don't have another meeting today"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "메신저 대화 완성",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-05",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 5,
+      "booklet": "나책형",
+      "question_type": "생활영어",
+      "question_subtype": "일상 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "A: Aren’t you going to have lunch?\nB: No, I’m not hungry. I’d rather read my book. I’m reading The Lucky Club.\nA: The Lucky Club? What’s it about?\nB: Well, it’s about a group of Korean women who live in Los Angeles. The main character is a woman born in America whose mother came from Korea.\nA: It sounds interesting. Who’s it by?\nB: _____________________________.\nA: She wrote The Heroine Generation, too, didn’t she?\nB: No, that was written by May Lee.\nA: Oh, I see.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "I have already read it"
+        },
+        {
+          "no": 2,
+          "text": "Lin Lee is the author"
+        },
+        {
+          "no": 3,
+          "text": "It originally belongs to me"
+        },
+        {
+          "no": 4,
+          "text": "She is one of my relatives in Korea"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "일상 대화 완성",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-06",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 6,
+      "booklet": "나책형",
+      "question_type": "제목",
+      "question_subtype": "실용문 제목 추론",
+      "stem": "(A)에 들어갈 윗글의 제목으로 가장 적절한 것은?",
+      "passage": "noplasticjuly http://noplasticjuly.org\n(A)\nEach year in July people all over the world aim to exclude common plastic waste items from their daily life, opting instead for reusable containers or those made from biodegradable materials. We think this is a great idea and why not make it a year-round effort at home and in the workplace. The vision started in Western Australia in 2011 and has since moved across the world to help promote the vision and stop the earth becoming further saturated with plastic materials which are part of our convenience lifestyle. Lots of items are designed to be used once and disposed of. They fill up bins in homes, schools, at work and on streets across the world. You can assist in achieving the goal of having a world without plastic waste.\nChoose what you will do\n□ Avoid single-use plastic packaging\n□ Target the takeaway items that could end up in the ocean\n□ Go completely plastic free\nI will participate\n□ for 1 day □ for 1 week □ for 1 month □ from now on",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Development of Single-Use Items"
+        },
+        {
+          "no": 2,
+          "text": "Join the Plastic-Free Challenge"
+        },
+        {
+          "no": 3,
+          "text": "How to Dispose of Plastic Items"
+        },
+        {
+          "no": 4,
+          "text": "Simple Ways to Save Energy"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "제목",
+        "subtype": "실용문 제목 추론",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-07",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 7,
+      "booklet": "나책형",
+      "question_type": "내용불일치",
+      "question_subtype": "실용문 세부정보 불일치",
+      "stem": "윗글에서 캠페인에 관한 내용과 일치하지 않는 것은?",
+      "passage": "noplasticjuly http://noplasticjuly.org\nEach year in July people all over the world aim to exclude common plastic waste items from their daily life, opting instead for reusable containers or those made from biodegradable materials. We think this is a great idea and why not make it a year-round effort at home and in the workplace. The vision started in Western Australia in 2011 and has since moved across the world to help promote the vision and stop the earth becoming further saturated with plastic materials which are part of our convenience lifestyle. Lots of items are designed to be used once and disposed of. They fill up bins in homes, schools, at work and on streets across the world. You can assist in achieving the goal of having a world without plastic waste.\nChoose what you will do\n□ Avoid single-use plastic packaging\n□ Target the takeaway items that could end up in the ocean\n□ Go completely plastic free\nI will participate\n□ for 1 day □ for 1 week □ for 1 month □ from now on",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "2011년 서호주에서 시작되었다."
+        },
+        {
+          "no": 2,
+          "text": "플라스틱 과다 사용을 줄이기 위해 전 세계로 확산되었다."
+        },
+        {
+          "no": 3,
+          "text": "실천할 활동을 선택하여 참여할 수 있다."
+        },
+        {
+          "no": 4,
+          "text": "최대 한 달까지 참여할 수 있다."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용불일치",
+        "subtype": "실용문 세부정보 불일치",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-08",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 8,
+      "booklet": "나책형",
+      "question_type": "어휘",
+      "question_subtype": "문맥상 어휘 의미",
+      "stem": "밑줄 친 assess의 의미와 가장 가까운 것은?",
+      "passage": "Consular services\nWe welcome all feedback about our consular services, whether you receive them in the UK or from one of our embassies, high commissions or consulates abroad. Tell us when we get things wrong so that we can assess and improve our services. If you want to make a complaint about a consular service you have received, we want to help you resolve it as quickly as possible. If you are complaining on behalf of someone else, we must have written, signed consent from that person allowing us to share their personal information with you before we can reply. Send details of your complaint to our feedback contact form. We will record and examine your complaint, and use the information you provide to help make sure that we offer the best possible help and support to our customers. The relevant embassy, high commission or consulate will reply to you.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "upgrade"
+        },
+        {
+          "no": 2,
+          "text": "prolong"
+        },
+        {
+          "no": 3,
+          "text": "evaluate"
+        },
+        {
+          "no": 4,
+          "text": "render"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "문맥상 어휘 의미",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-09",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 9,
+      "booklet": "나책형",
+      "question_type": "목적",
+      "question_subtype": "실용문 목적",
+      "stem": "윗글의 목적으로 가장 적절한 것은?",
+      "passage": "Consular services\nWe welcome all feedback about our consular services, whether you receive them in the UK or from one of our embassies, high commissions or consulates abroad. Tell us when we get things wrong so that we can assess and improve our services. If you want to make a complaint about a consular service you have received, we want to help you resolve it as quickly as possible. If you are complaining on behalf of someone else, we must have written, signed consent from that person allowing us to share their personal information with you before we can reply. Send details of your complaint to our feedback contact form. We will record and examine your complaint, and use the information you provide to help make sure that we offer the best possible help and support to our customers. The relevant embassy, high commission or consulate will reply to you.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "to give directions to the consulate"
+        },
+        {
+          "no": 2,
+          "text": "to explain how to file complaints"
+        },
+        {
+          "no": 3,
+          "text": "to lay out the employment process"
+        },
+        {
+          "no": 4,
+          "text": "to announce the opening hours"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "실용문 목적",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-10",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 10,
+      "booklet": "나책형",
+      "question_type": "주제",
+      "question_subtype": "장문 주제 추론",
+      "stem": "다음 글의 주제로 가장 적절한 것은?",
+      "passage": "Young people are fast learners. They are energetic, active and have a ‘can-do’ mentality. Given the support and right opportunities, they can take the lead in their own development as well as the development of their communities. In many developing countries, agriculture is still the largest employer and young farmers play an important role in ensuring food security for future generations. They face many challenges, however. For example, it is very difficult to own land or get a loan if you do not have a house which, if you are young and only just starting your career, is often not yet possible. Working in agriculture requires substantial and long-term investments. It is also quite risky and uncertain, because it relies heavily on the climate: flooding, drought and storms can damage and destroy farmers’ crops and affect livestock.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "the economic advantages of working in the agricultural sector"
+        },
+        {
+          "no": 2,
+          "text": "the importance of technology in modern farming practices"
+        },
+        {
+          "no": 3,
+          "text": "the roles of young farmers and the challenges they face"
+        },
+        {
+          "no": 4,
+          "text": "young people’s efforts for urban development"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "주제",
+        "subtype": "장문 주제 추론",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-11",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 11,
+      "booklet": "나책형",
+      "question_type": "목적",
+      "question_subtype": "이메일·서신 목적",
+      "stem": "다음 글의 목적으로 가장 적절한 것은?",
+      "passage": "citycouncil@woodville.gov\nheadcouncil@woodville.gov\nApril 3, 2025\nAttention Council\nDear Members of the Woodville City Council,\nI am writing to inform you of several issues in our community that need attention. A resident, John Smith, of 123 Elm Street, has reported problems with the road conditions on Elm Street, especially between Maple Avenue and Oak Street. There are many potholes and cracks that have worsened after recent heavy rain, causing traffic disruptions and safety hazards. Even though temporary repairs have been made, the problems continue.\nThe resident is also concerned about poor lighting in Central Park, especially along Park Lane, because broken or missing streetlights have led to minor accidents and lowered property values. He requests that the Council repair Elm Street and improve the lighting in the park.\nI urge the Council to address these issues for the safety and well-being of our community. Thank you for your attention to these matters. I trust we will work together to resolve these issues effectively.\nSincerely,\nStephen James\nHead of Woodville City Council",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "to express gratitude to the Council for their efforts"
+        },
+        {
+          "no": 2,
+          "text": "to invite the Council to visit Central Park"
+        },
+        {
+          "no": 3,
+          "text": "to solicit the Council to deal with the community problems"
+        },
+        {
+          "no": 4,
+          "text": "to update the Council on recent repairs made in the area"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "이메일·서신 목적",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-12",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 12,
+      "booklet": "나책형",
+      "question_type": "문법",
+      "question_subtype": "밑줄 어법 오류 판별",
+      "stem": "밑줄 친 부분 중 어법상 옳지 않은 것을 고르시오.",
+      "passage": "The city opened the Smart Senior Citizens’ Center, a leisure facility that offers ① customized programs for the elderly. It ② features virtual activities such as silver aerobics and ③ laughter therapy, monitors health metrics in collaboration with public health centers, and ④ including indoor gardening activities.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "customized programs for the elderly"
+        },
+        {
+          "no": 2,
+          "text": "features virtual activities such as silver aerobics"
+        },
+        {
+          "no": 3,
+          "text": "laughter therapy, monitors health metrics in collaboration with public health centers, and"
+        },
+        {
+          "no": 4,
+          "text": "including indoor gardening activities"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "밑줄 어법 오류 판별",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-13",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 13,
+      "booklet": "나책형",
+      "question_type": "문법",
+      "question_subtype": "밑줄 어법 오류 판별",
+      "stem": "밑줄 친 부분 중 어법상 옳지 않은 것을 고르시오.",
+      "passage": "Fire served humans in many ways besides ① cooking. With it they could begin ② rearranging environments to suit themselves, clearing land to stimulate the growth of wild foods and ③ opening landscapes to encourage the proliferation of food animals that could be later driven by fire to a place ④ choosing to harvest them.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "cooking"
+        },
+        {
+          "no": 2,
+          "text": "rearranging environments to suit themselves, clearing land to stimulate the growth of wild foods and"
+        },
+        {
+          "no": 3,
+          "text": "opening landscapes to encourage the proliferation of food animals that could be later driven by fire to a place"
+        },
+        {
+          "no": 4,
+          "text": "choosing to harvest them"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "밑줄 어법 오류 판별",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-14",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 14,
+      "booklet": "나책형",
+      "question_type": "내용불일치",
+      "question_subtype": "실용문 세부정보 불일치",
+      "stem": "다음 글의 내용과 일치하지 않는 것은?",
+      "passage": "KIDS SUMMER ART CAMP 2025\nJoin the Stan José Art Museum (SJAM) for a week of fun! Campers get behind-the-scenes access to exhibitions, experiment with the artistic process, and show off their own work in a student exhibition.\nWHO\nFor children ages 6 - 14\nEach camper will receive individual artistic support, encouragement, and creative challenges unique to their learning style and skill level.\nWHAT\nJoin SJAM for a summer art camp that pairs creative exploration of art materials and processes led by our experienced gallery teachers and studio art educators. In addition, campers will engage in interpretive art and science lessons created by Eddie Brown, a STEM consultant.\nART CAMP EXHIBITION\nWe invite families and caregivers to attend a weekly exhibition reception of campers’ artwork to celebrate the artistic achievements of each participant.\nWHEN\nAll camps run 9 am - 3 pm, Monday - Friday.\nMonday, June 9 - Friday, July 25 (no camp the week of June 30)",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Campers will have opportunities to display their work in a student exhibition."
+        },
+        {
+          "no": 2,
+          "text": "The camp includes individual artistic support for children ages 6 - 14."
+        },
+        {
+          "no": 3,
+          "text": "A STEM consultant developed interpretive art and science lessons."
+        },
+        {
+          "no": 4,
+          "text": "The camp runs with no break between June 9 and July 25."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용불일치",
+        "subtype": "실용문 세부정보 불일치",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-15",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 15,
+      "booklet": "나책형",
+      "question_type": "내용일치",
+      "question_subtype": "실용문 세부정보 일치",
+      "stem": "다음 글의 내용과 일치하는 것은?",
+      "passage": "Department of Health and Human Services\nMission Statement\nThe mission of the Department of Health and Human Services (HHS) is to enhance the health and well-being of all individuals in the nation, by providing for effective health and human services and by fostering sound, sustained advances in the sciences underlying medicine, public health, and social services.\nOrganizational Structure\nHHS accomplishes its mission through programs and initiatives that cover a wide spectrum of activities. Eleven operating divisions, including eight agencies in the Public Health Service and three human services agencies, administer HHS’s programs. While HHS is a domestic agency working to protect and promote the health and well-being of the American people, the interconnectedness of our world requires that HHS engage globally to fulfill its mission.\nCross-Agency Collaborations\nImproving health and human services outcomes cannot be achieved by the Department on its own; collaborations are critical to achieve our goals and objectives. HHS collaborates closely with other federal departments and agencies on cross-cutting topics.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "HHS aims to improve the health and well-being of low-income families only."
+        },
+        {
+          "no": 2,
+          "text": "HHS’s programs are administered by the eleven operating divisions."
+        },
+        {
+          "no": 3,
+          "text": "HHS does not work with foreign countries to complete its mission."
+        },
+        {
+          "no": 4,
+          "text": "HHS acts independently from other federal departments and agencies to achieve its goals."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용일치",
+        "subtype": "실용문 세부정보 일치",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-16",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 16,
+      "booklet": "나책형",
+      "question_type": "문장삽입",
+      "question_subtype": "논리·지시어 기반 문장삽입",
+      "stem": "주어진 문장이 들어갈 위치로 가장 적절한 것은?",
+      "passage": "[주어진 문장] Schedule your time in a way that relegates distracting activities, such as news consumption and social-media scanning, to prescribed times.\n\nWhen you learn to drive, you are taught to maintain a level of situational awareness that is wide enough to help you anticipate problems but not so wide that it distracts you. The same goes for your project. ( ① ) You need to know what’s going on around you that might affect your life and work, but not what is irrelevant to these things. ( ② ) I am not advocating a “full ostrich” model of ignoring the outside world entirely. ( ③ ) Rather, I mean to recommend ordering your information intake so that extraneous stuff doesn’t eat up your attention. ( ④ ) Perhaps you could decide to read the news for 30 minutes in the morning and vegetate* on social media for 30 minutes at the end of the day.\n* vegetate: 하는 일 없이 지내다",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "①"
+        },
+        {
+          "no": 2,
+          "text": "②"
+        },
+        {
+          "no": 3,
+          "text": "③"
+        },
+        {
+          "no": 4,
+          "text": "④"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "문장삽입",
+        "subtype": "논리·지시어 기반 문장삽입",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-17",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 17,
+      "booklet": "나책형",
+      "question_type": "무관한 문장",
+      "question_subtype": "문단 흐름상 무관문장",
+      "stem": "다음 글의 흐름상 어색한 문장은?",
+      "passage": "As OECD countries prepare for an AI revolution, underscored by rapid advancements in generative AI and an increased availability of AI-skilled workers, the landscape of employment is poised for significant change.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "To navigate this shift, it’s critical to prioritise training and education to equip both current and future workers with the necessary skills, and to support displaced workers with adequate social protection."
+        },
+        {
+          "no": 2,
+          "text": "Additionally, safeguarding workers’ rights in the face of AI integration and ensuring inclusive labour markets become paramount."
+        },
+        {
+          "no": 3,
+          "text": "Social dialogue will also be key to success in this new era."
+        },
+        {
+          "no": 4,
+          "text": "Many experts believe that AI will completely replace all human jobs within the next decade. Together, these actions will ensure that the AI revolution benefits all, transforming potential risks into opportunities for growth and innovation."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "무관한 문장",
+        "subtype": "문단 흐름상 무관문장",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-18",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 18,
+      "booklet": "나책형",
+      "question_type": "순서배열",
+      "question_subtype": "단락 순서 배열",
+      "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+      "passage": "The idea that society should allocate economic rewards and positions of responsibility according to merit is appealing for several reasons.\n(A) An economic system that rewards effort, initiative, and talent is likely to be more productive than one that pays everyone the same, regardless of contribution, or that hands out desirable social positions based on favoritism.\n(B) Rewarding people strictly on their merits also has the virtue of fairness; it does not discriminate on any basis other than achievement.\n(C) Two of these reasons are generalized versions of the case for merit in hiring efficiency and fairness.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "(A) － (C) － (B)"
+        },
+        {
+          "no": 2,
+          "text": "(B) － (C) － (A)"
+        },
+        {
+          "no": 3,
+          "text": "(C) － (A) － (B)"
+        },
+        {
+          "no": 4,
+          "text": "(C) － (B) － (A)"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "순서배열",
+        "subtype": "단락 순서 배열",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-19",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 19,
+      "booklet": "나책형",
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Active listening is an art, a skill and a discipline that takes __________________. To develop good listening skills, you need to understand what is involved in effective communication and develop the techniques to sit quietly and listen. This involves ignoring your own needs and focusing on the person speaking―a task made more difficult by the way the human brain works. When someone talks to you, your brain immediately begins processing the words, body language, tone, inflection and perceived meanings coming from the other person. Instead of hearing one noise, you hear two: the noise the other person is making and the noise in your own head. Unless you train yourself to remain vigilant, the brain usually ends up paying attention to the noise in your own head. That’s where active listening techniques come into play. Hearing becomes listening only when you pay attention to what the person is saying and follow it very closely.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "a sense of autonomy"
+        },
+        {
+          "no": 2,
+          "text": "a creative mindset"
+        },
+        {
+          "no": 3,
+          "text": "a high degree of self-control"
+        },
+        {
+          "no": 4,
+          "text": "an extroverted personality"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-national-english-20",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 20,
+      "booklet": "나책형",
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "The holiday season is a time to give thanks, reflect on the past year, and spend time with family and friends. However, if you’re not careful, it can also be a time you overspend on holiday purchases. People have an innate impulse to overspend, experts say. They are “wired” to be consumers. The short-term gratification of giving gifts to loved ones can eclipse the long-term focus that’s needed to be good with money. That’s where many people fall short. We can overspend because our long-term goals are much more abstract, and it actually requires us to do extra levels of cognitive processing to delay instant gratification. Additionally, consumers may feel ______________________________ because they don’t want to appear “cheap.” Many companies also promote deals during the holidays that can encourage people to spend more than usual.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "a desire to work at overseas companies"
+        },
+        {
+          "no": 2,
+          "text": "responsible for establishing their long-term goals"
+        },
+        {
+          "no": 3,
+          "text": "like limiting their spending during the holiday season"
+        },
+        {
+          "no": 4,
+          "text": "the social pressure to spend more than they might like"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "2025",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-01",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 1,
+      "booklet": "B책형",
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Some plant diseases are indeed difficult to ___________ because they can spread rapidly and easily, impacting multiple plants in a vast area.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "nourish"
+        },
+        {
+          "no": 2,
+          "text": "eradicate"
+        },
+        {
+          "no": 3,
+          "text": "proliferate"
+        },
+        {
+          "no": 4,
+          "text": "detect"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-02",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 2,
+      "booklet": "B책형",
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "In the business world, ___________ is highly valued as it showcases a person’s commitment to meeting deadlines and respecting others’ time.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "humility"
+        },
+        {
+          "no": 2,
+          "text": "sincerity"
+        },
+        {
+          "no": 3,
+          "text": "frugality"
+        },
+        {
+          "no": 4,
+          "text": "punctuality"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-03",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 3,
+      "booklet": "B책형",
+      "question_type": "문법",
+      "question_subtype": "문장완성형 어법",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Preliminary investigations indicate that some, if not all, of the clients’ money, ___________ to be $6 million in total, has found its way into unquoted companies and property purchases.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "believe"
+        },
+        {
+          "no": 2,
+          "text": "believing"
+        },
+        {
+          "no": 3,
+          "text": "believed"
+        },
+        {
+          "no": 4,
+          "text": "believes"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "문장완성형 어법",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-04",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 4,
+      "booklet": "B책형",
+      "question_type": "생활영어",
+      "question_subtype": "일상 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Yuna: Hi Jenny, I need your advice on buying a car. (10:30 am)\nJenny: Hi, do you want to buy a car? What kind of car? (10:31 am)\nYuna: Maybe a mid-sized sedan or an SUV. (10:32 am)\nJenny: An SUV is more practical. (10:32 am)\nYuna: SUVs are more expensive than sedans. ______________. (10:33 am)\nJenny: One of my friends is a used car dealer. He can give you a good deal. (10:34 am)\nYuna: Really? That would be nice. (10:34 am)\nJenny: Do you want his number? (10:35 am)\nYuna: Sure. (10:35 am)\nJenny: Just one second. (10:35 am)\n707-123-5678 (10:36 am)\nYuna: Thanks! (10:36 am)",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "I’m on a tight budget"
+        },
+        {
+          "no": 2,
+          "text": "I need to get in shape"
+        },
+        {
+          "no": 3,
+          "text": "It should clear up soon"
+        },
+        {
+          "no": 4,
+          "text": "I can pick you up later"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "일상 대화 완성",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-05",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 5,
+      "booklet": "B책형",
+      "question_type": "생활영어",
+      "question_subtype": "일상 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "A: How many copies of the presentation materials do you think we’ll need?\nB: 60 should be enough, but it’s always good to have extras.\nA: True. Better safe than sorry. How many would you recommend then?\nB: Let’s make it 75 just in case we have more attendees than expected like last time.\nA: Good idea. _______________________________________?\nB: Absolutely. We are going to have people asking for the presentation materials after the presentation.\nA: Sure, that way everyone can easily have it whenever needed.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "How early do we need to distribute the materials"
+        },
+        {
+          "no": 2,
+          "text": "Should we also have a digital version for sharing"
+        },
+        {
+          "no": 3,
+          "text": "Will the materials be printed in color or black and white"
+        },
+        {
+          "no": 4,
+          "text": "Are there any specific materials we should avoid including"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "일상 대화 완성",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-06",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 6,
+      "booklet": "B책형",
+      "question_type": "제목",
+      "question_subtype": "실용문 제목 추론",
+      "stem": "(A)에 들어갈 윗글의 제목으로 가장 적절한 것은?",
+      "passage": "(A)\nWe have been notified of a scam targeting people through text messages requesting they pay an overdue parking ticket.\n- These text messages are not from us.\n- Do not click the link or provide payment details.\n- Report these messages to your cell phone provider and then delete them.\n- We do not notify the public of fines through texting, media, or social media.\nCity-approved notification methods for parking tickets:\n- Ticket served to vehicle\n- Ticket sent by post to registered owner of vehicle",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "City Parking Ticket Payment Methods"
+        },
+        {
+          "no": 2,
+          "text": "How to Avoid Getting Parking Tickets"
+        },
+        {
+          "no": 3,
+          "text": "Save Time and Money! Helpful Parking Tips"
+        },
+        {
+          "no": 4,
+          "text": "Alert! Fake Parking Ticket Payment Text Messages"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "제목",
+        "subtype": "실용문 제목 추론",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-07",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 7,
+      "booklet": "B책형",
+      "question_type": "내용일치",
+      "question_subtype": "실용문 세부정보 일치",
+      "stem": "윗글의 내용과 일치하는 것은?",
+      "passage": "We have been notified of a scam targeting people through text messages requesting they pay an overdue parking ticket.\n- These text messages are not from us.\n- Do not click the link or provide payment details.\n- Report these messages to your cell phone provider and then delete them.\n- We do not notify the public of fines through texting, media, or social media.\nCity-approved notification methods for parking tickets:\n- Ticket served to vehicle\n- Ticket sent by post to registered owner of vehicle",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "전달된 링크에 결제 세부 정보를 입력해야 한다."
+        },
+        {
+          "no": 2,
+          "text": "수신한 문자는 삭제하면 안 된다."
+        },
+        {
+          "no": 3,
+          "text": "시에서는 벌금을 문자로 통보한다."
+        },
+        {
+          "no": 4,
+          "text": "고지서는 등록된 차량 소유주에게 우편으로 발송된다."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용일치",
+        "subtype": "실용문 세부정보 일치",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-08",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 8,
+      "booklet": "B책형",
+      "question_type": "어휘",
+      "question_subtype": "문맥상 어휘 의미",
+      "stem": "밑줄 친 critical의 의미와 가장 가까운 것은?",
+      "passage": "Health for People https://healthforpeople.or.kr\nHealth for People\nPeople should be able to live a happy, healthy, and prosperous life. Health is a substantial part of human right, and makes a critical contribution to societal well-being, economic growth, and peace. But access to health is not equitable. The National Health Center Foundation (NHC Foundation) is here to support the National Health Center (NHC) to achieve its vision of a nation in which all people attain the highest level of health. The NHC aims to promote health and serve the vulnerable. The NHC Foundation is committed to helping the NHC by partnering with diverse actors, including businesses, philanthropists, and the general public.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "pivotal"
+        },
+        {
+          "no": 2,
+          "text": "perilous"
+        },
+        {
+          "no": 3,
+          "text": "analytical"
+        },
+        {
+          "no": 4,
+          "text": "judgmental"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "문맥상 어휘 의미",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-09",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 9,
+      "booklet": "B책형",
+      "question_type": "목적",
+      "question_subtype": "실용문 목적",
+      "stem": "윗글의 목적으로 가장 적절한 것은?",
+      "passage": "Health for People https://healthforpeople.or.kr\nHealth for People\nPeople should be able to live a happy, healthy, and prosperous life. Health is a substantial part of human right, and makes a critical contribution to societal well-being, economic growth, and peace. But access to health is not equitable. The National Health Center Foundation (NHC Foundation) is here to support the National Health Center (NHC) to achieve its vision of a nation in which all people attain the highest level of health. The NHC aims to promote health and serve the vulnerable. The NHC Foundation is committed to helping the NHC by partnering with diverse actors, including businesses, philanthropists, and the general public.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "의료비 지원이 필요한 사람들을 위한 기부를 독려하려고"
+        },
+        {
+          "no": 2,
+          "text": "행복하고 건강한 삶을 위한 캠페인을 제안하려고"
+        },
+        {
+          "no": 3,
+          "text": "NHC를 지원하는 기관을 소개하려고"
+        },
+        {
+          "no": 4,
+          "text": "NHC의 파트너를 선정하려고"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "실용문 목적",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-10",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 10,
+      "booklet": "B책형",
+      "question_type": "목적",
+      "question_subtype": "이메일·서신 목적",
+      "stem": "다음 글의 목적으로 가장 적절한 것은?",
+      "passage": "chlsbrown@cbsys.com\ntomsmith@boogle.com\nJune 21, 2025\nThank you for the interview\nDear Mr. Charles Brown,\nI am writing to thank you for the interview last week. I truly enjoyed our conversation. The information you shared about your new Account Management System was very valuable. I would like to follow up now to see if there are any updates regarding the status of my application. This position looks like a great fit for me and my career goals. Anything you can share about your decision timeline or any next steps would be greatly appreciated. I would gladly provide any additional information if needed.\nThank you again.\nSincerely,\nTom Smith",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "to submit an application form"
+        },
+        {
+          "no": 2,
+          "text": "to set up an interview appointment"
+        },
+        {
+          "no": 3,
+          "text": "to inquire about updates on the decision process"
+        },
+        {
+          "no": 4,
+          "text": "to request more information about the company’s business"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "이메일·서신 목적",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-11",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 11,
+      "booklet": "B책형",
+      "question_type": "내용일치",
+      "question_subtype": "실용문 세부정보 일치",
+      "stem": "다음 글에서 The National Independence Museum에 대한 내용과 일치하는 것은?",
+      "passage": "NIM https://nim.memorial.or.kr\nThe National Independence Museum\nThe National Independence Museum preserves the national history through exhibitions, research, and educational programs, while fostering national pride. We invite you to experience this legacy and hear the enduring calls for peace in a scenic rural setting.\nMajor Projects\n－Exhibitions & Collection Management: A total of 150,000 relics of the independence movement are displayed in eight exhibition halls.\n－Research: Dedicated to the study of the independence movement, the Museum supports scholarly work on related historical topics.\n－Education: Through educational programs, the Museum promotes the national identity and deepens historical understanding among citizens.\n－Cultural Events: Regular cultural events are held to provide visitors with insights into the national history and culture.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "It is located in an urban environment surrounded by many skyscrapers."
+        },
+        {
+          "no": 2,
+          "text": "It displays more than a million artifacts related to the independence movement."
+        },
+        {
+          "no": 3,
+          "text": "It supports educational activities instead of scholarly projects."
+        },
+        {
+          "no": 4,
+          "text": "It offers visitors cultural events on a regular basis."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용일치",
+        "subtype": "실용문 세부정보 일치",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-12",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 12,
+      "booklet": "B책형",
+      "question_type": "내용불일치",
+      "question_subtype": "실용문 세부정보 불일치",
+      "stem": "다음 글의 내용과 일치하지 않는 것은?",
+      "passage": "THE LARGEST AVIATION COLLECTIBLES SHOW IN THE EAST COAST\nWhen: Saturday, September 6, 2025, 10 a.m. – 6 p.m.\nWhere: Grand Exposition Center, 160 Airport Avenue\n• $10 Admission\n• Children under 12 Free\n• Hourly Door Prizes\nOver 90 Tables of Hard-to-find Airline and Transportation Collectibles!\nDiscover and Buy Sensational Domestic and Foreign Airline Collectibles such as: Airline & Travel Posters, Diecast Models, Thousands of Other Historic Airline & Transportation Artifacts and Much More!",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "The East Coast’s biggest aviation collectibles show will take place in September."
+        },
+        {
+          "no": 2,
+          "text": "Door prizes are exclusively for children under 12."
+        },
+        {
+          "no": 3,
+          "text": "Rare airline and transportation collectibles will be displayed at the show."
+        },
+        {
+          "no": 4,
+          "text": "Visitors can see both national and international collectibles."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용불일치",
+        "subtype": "실용문 세부정보 불일치",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-13",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 13,
+      "booklet": "B책형",
+      "question_type": "문법",
+      "question_subtype": "밑줄 어법 오류 판별",
+      "stem": "밑줄 친 부분 중 어법상 옳지 않은 것을 고르시오.",
+      "passage": "We tend ① to imagine Robin Hood and outlaws in general as fugitives because they defied the king’s officials and operated ② outside the law in the great forests of the kingdom. What we forget is that there ③ were an established process behind the creation of outlaws. On the whole, men did not choose to become outlaws; they ④ were made outlaws.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "to imagine Robin Hood and outlaws in general as fugitives because they defied the king’s officials and operated"
+        },
+        {
+          "no": 2,
+          "text": "outside the law in the great forests of the kingdom. What we forget is that there"
+        },
+        {
+          "no": 3,
+          "text": "were an established process behind the creation of outlaws. On the whole, men did not choose to become outlaws; they"
+        },
+        {
+          "no": 4,
+          "text": "were made outlaws."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "밑줄 어법 오류 판별",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-14",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 14,
+      "booklet": "B책형",
+      "question_type": "문법",
+      "question_subtype": "밑줄 어법 오류 판별",
+      "stem": "밑줄 친 부분 중 어법상 옳지 않은 것을 고르시오.",
+      "passage": "The olive tree was ① such a driving force in the economies of the Ancient Greek city-states ② that it was believed ③ to have been a gift of gods―namely from Athena, the goddess of wisdom, ④ whom Athens took its name.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "such a driving force in the economies of the Ancient Greek city-states"
+        },
+        {
+          "no": 2,
+          "text": "that it was believed"
+        },
+        {
+          "no": 3,
+          "text": "to have been a gift of gods―namely from Athena, the goddess of wisdom,"
+        },
+        {
+          "no": 4,
+          "text": "whom Athens took its name."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "밑줄 어법 오류 판별",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-15",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 15,
+      "booklet": "B책형",
+      "question_type": "주제",
+      "question_subtype": "장문 주제 추론",
+      "stem": "다음 글의 주제로 가장 적절한 것은?",
+      "passage": "The reason artificial blue light in devices can be so harmful in the evening is that it mimics the sun’s natural blue light―which confuses the body’s circadian clock. A study showed that viewing artificial blue light in the evening will push sleep-inducing melatonin hormones down drastically, disrupting bedtimes and affecting daytime behavior. But getting that same blue light from the sun, which contains a health-boosting full spectrum of light, does the opposite. According to the study, the more daytime blue light a person gets, the better defense they have against the harms of evening blue light from screens. Thus, packing the day with sunshine creates a blue-light build-up that helps counteract the consequences of that artificial light at night. In other words, the more sunlight exposure a child gets during the day, the better their brain can build a wall against the harms of artificial blue light later.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Sunlight’s help in fighting artificial blue light effects"
+        },
+        {
+          "no": 2,
+          "text": "The dangers of using devices during the day"
+        },
+        {
+          "no": 3,
+          "text": "How screens affect children’s sleep cycles"
+        },
+        {
+          "no": 4,
+          "text": "Why melatonin levels drop in the evening"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "주제",
+        "subtype": "장문 주제 추론",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-16",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 16,
+      "booklet": "B책형",
+      "question_type": "순서배열",
+      "question_subtype": "단락 순서 배열",
+      "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+      "passage": "Usually toddlers picking things up from the ground means trouble.\n(A) The family reported the find to the Israel Antiquities Authority, which determined it is a beetle-shaped seal from the Middle Bronze Age.\n(B) But as 3-year-old Ziv Nitzan of Israel brushed away the sand on what seemed to be a rock, she revealed a nearly 4,000-year-old Egyptian artifact.\n(C) Ziv was awarded a certificate for good citizenship, and the Heritage Minister of Israel said the seal “connects us to a grand story,” and that “even children can be a part of discovering history.”",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "(A) － (C) － (B)"
+        },
+        {
+          "no": 2,
+          "text": "(B) － (A) － (C)"
+        },
+        {
+          "no": 3,
+          "text": "(B) － (C) － (A)"
+        },
+        {
+          "no": 4,
+          "text": "(C) － (B) － (A)"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "순서배열",
+        "subtype": "단락 순서 배열",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-17",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 17,
+      "booklet": "B책형",
+      "question_type": "문장삽입",
+      "question_subtype": "논리·지시어 기반 문장삽입",
+      "stem": "주어진 문장이 들어갈 위치로 가장 적절한 것은?",
+      "passage": "[주어진 문장] However, according to Mike Tipton, a professor at University of Portsmouth, this is far from the quickest way of lowering your body temperature.\n\nThere are plenty of simple, scientifically supported techniques that will help you handle the heat. ( ① ) If you’re feeling the heat and somebody offers you a fan, it’s likely that you’ll try and cool your face first. ( ② ) Certainly, all that breeze on your face will stimulate cold receptors there, which will give you a very powerful sensation of comfort. But actually, it’s not going to extract the heat from your body. Instead, a better cooling strategy is to immerse your hands in cold water for 15 to 20 minutes. ( ③ ) Your hands have a high surface area to mass area—they have lots of blood flowing in them when you’re hot. ( ④ ) If your core temperature is hot, your body will send blood to the extremities in order to lose heat.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "①"
+        },
+        {
+          "no": 2,
+          "text": "②"
+        },
+        {
+          "no": 3,
+          "text": "③"
+        },
+        {
+          "no": 4,
+          "text": "④"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "문장삽입",
+        "subtype": "논리·지시어 기반 문장삽입",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-18",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 18,
+      "booklet": "B책형",
+      "question_type": "무관한 문장",
+      "question_subtype": "문단 흐름상 무관문장",
+      "stem": "다음 글의 흐름상 어색한 문장은?",
+      "passage": "Scientists in the UK grew special tomatoes with extra vitamin D, which is important for people’s health. Vitamin D deficiency affects about one billion people worldwide.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Tomatoes naturally contain a substance that gets converted into vitamin D."
+        },
+        {
+          "no": 2,
+          "text": "The team altered the genes of the tomato plants, breeding them to have more of this substance than usual."
+        },
+        {
+          "no": 3,
+          "text": "Each tomato came to have about as much vitamin D as two medium-sized eggs."
+        },
+        {
+          "no": 4,
+          "text": "Moreover, tomatoes are commonly eaten raw in salads and served as a cooked vegetable. The scientists think the technique could be used with other foods, too."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "무관한 문장",
+        "subtype": "문단 흐름상 무관문장",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-19",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 19,
+      "booklet": "B책형",
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "A hunter-gatherer in the Stone Age knew how to make her own clothes, how to start a fire, how to hunt rabbits and how to escape lions. We think we know far more today, but as individuals, we actually know far less. We rely on the expertise of others for almost all our needs. In one humbling experiment, people were asked to evaluate how well they understood the workings of an ordinary zipper. Most people confidently replied that they understood zippers very well―after all, they use them all the time. They were then asked to describe in as much detail as possible all the steps involved in the zipper’s operation. Most people had no idea. This is what Steven Sloman and Philip Fernbach have termed ‘the knowledge illusion’. We think we know a lot, even though individually we know very little, because we treat knowledge ___________________________ as if it were our own.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "from hands-on experiences"
+        },
+        {
+          "no": 2,
+          "text": "in the minds of others"
+        },
+        {
+          "no": 3,
+          "text": "gained during education"
+        },
+        {
+          "no": 4,
+          "text": "learned through trial and error"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2025-local-english-20",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2025,
+      "subject": "영어",
+      "question_no": 20,
+      "booklet": "B책형",
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "A gazelle on the African savanna is trying not to be eaten by cheetahs, but it is also trying to outrun other gazelles when a cheetah attacks. What matters to the gazelle is being faster than other gazelles, not being faster than cheetahs. In the same way, psychologists sometimes wonder why people are endowed with the ability to learn the part of Hamlet or understand calculus when neither skill was of much use to mankind in the primitive conditions where his intellect was shaped. Einstein would probably have been as hopeless as anybody in working out how to catch a woolly rhinoceros. Nicholas Humphrey, a Cambridge psychologist, was the first to see clearly the solution to this puzzle. We use our intellects not to solve practical problems but to outwit each other. Deceiving people, detecting deceit, understanding people’s motives, manipulating people―these are what intellect is used for. So what matters is ________________________________.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "not how clever and crafty you are but how much more clever and craftier you are than other people"
+        },
+        {
+          "no": 2,
+          "text": "that individuals act according to their collective interest rather than their own personal interest"
+        },
+        {
+          "no": 3,
+          "text": "to design a society where members cooperate to find optimal solutions to benefit themselves"
+        },
+        {
+          "no": 4,
+          "text": "coming up with the best solution to practical problems in a given condition"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "2025",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-01",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 1,
+      "booklet": "가책형",
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Today, as climate change makes some areas less hospitable than others, increasing numbers of people will move to the more __________ areas.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "inhumane"
+        },
+        {
+          "no": 2,
+          "text": "habitable"
+        },
+        {
+          "no": 3,
+          "text": "vulnerable"
+        },
+        {
+          "no": 4,
+          "text": "barren"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-02",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 2,
+      "booklet": "가책형",
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "The message was _____________, drawing my attention involuntarily and leaving me unable to look away from the speaker.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "trivial"
+        },
+        {
+          "no": 2,
+          "text": "boring"
+        },
+        {
+          "no": 3,
+          "text": "compelling"
+        },
+        {
+          "no": 4,
+          "text": "monotonous"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-03",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 3,
+      "booklet": "가책형",
+      "question_type": "문법",
+      "question_subtype": "문장완성형 어법",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Sustainable electric energy systems require that we utilize renewable sources for generating electricity and ___________ it as efficiently as possible.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "use"
+        },
+        {
+          "no": 2,
+          "text": "used"
+        },
+        {
+          "no": 3,
+          "text": "to use"
+        },
+        {
+          "no": 4,
+          "text": "are used"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "문장완성형 어법",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-04",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 4,
+      "booklet": "가책형",
+      "question_type": "생활영어",
+      "question_subtype": "메신저 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Kate (10:10 am): Hi, office printer isn't working. What do I do?\nRumy (10:11 am): Did you check paper or see any error messages?\nKate (10:11 am): Paper OK and no error messages.\nRumy (10:12 am): Then we need to get a technician fix it.\nKate (10:12 am): Got it. ______________________________________?\nRumy (10:13 am): Let our assistant know. She will handle it.\nKate (10:13 am): Do you have her extension number?\nRumy (10:14 am): 1114\nKate (10:14 am): Thanks!",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Who should I talk to about this"
+        },
+        {
+          "no": 2,
+          "text": "When will the printer be replaced"
+        },
+        {
+          "no": 3,
+          "text": "Where is the paper for the printer"
+        },
+        {
+          "no": 4,
+          "text": "Why does this printer fail when I'm busy"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "메신저 대화 완성",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-05",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 5,
+      "booklet": "가책형",
+      "question_type": "생활영어",
+      "question_subtype": "일상 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "A: Good morning, Jinu! How’s it going?\nB: I’m doing well. Thank you for asking. How are you?\nA: Actually, I’m very tired. I only got about 3 hours of sleep last night.\nB: Why is that?\nA: I have been working overtime 4 days in a row on the new project.\nB: Oh, I see... but make sure you take care of your health as well.\nA: Thank you. That’s nice of you to say that. I really have to stay healthy until I finish this project.\nB: _________________________________________?\nA: We don’t have a definite date, but it’ll probably take another week to complete.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "How long have you been working on the project"
+        },
+        {
+          "no": 2,
+          "text": "When do you think you’re going to get it done"
+        },
+        {
+          "no": 3,
+          "text": "How did you get so much work done"
+        },
+        {
+          "no": 4,
+          "text": "Why haven’t you asked for help"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "일상 대화 완성",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-06",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 6,
+      "booklet": "가책형",
+      "question_type": "제목",
+      "question_subtype": "실용문 제목 추론",
+      "stem": "(A)에 들어갈 윗글의 제목으로 가장 적절한 것은?",
+      "passage": "(A)\nWe are simplifying the rules to make recycling easier, while stimulating growth and maximizing environmental benefits.\nWe will make recycling easier:\n- Citizens will be able to recycle the same materials across the state whether at home, work or school.\n- Citizens will no longer need to check what is accepted for recycling in their local area.\nThe new default requirement for most households, schools, and workplaces will be 4 containers for:\n- residual (non-recyclable) waste\n- food waste (mixed with garden waste if appropriate)\n- paper\n- all other dry recyclable materials (plastic, metal and glass)",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Waste Collection Evaluation"
+        },
+        {
+          "no": 2,
+          "text": "Regional Differences in Recycling Systems"
+        },
+        {
+          "no": 3,
+          "text": "Causes of Household Waste"
+        },
+        {
+          "no": 4,
+          "text": "Simpler Recycling Policy"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "제목",
+        "subtype": "실용문 제목 추론",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-07",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 7,
+      "booklet": "가책형",
+      "question_type": "내용일치",
+      "question_subtype": "실용문 세부정보 일치",
+      "stem": "윗글의 내용과 일치하는 것은?",
+      "passage": "We are simplifying the rules to make recycling easier, while stimulating growth and maximizing environmental benefits.\nWe will make recycling easier:\n- Citizens will be able to recycle the same materials across the state whether at home, work or school.\n- Citizens will no longer need to check what is accepted for recycling in their local area.\nThe new default requirement for most households, schools, and workplaces will be 4 containers for:\n- residual (non-recyclable) waste\n- food waste (mixed with garden waste if appropriate)\n- paper\n- all other dry recyclable materials (plastic, metal and glass)",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "가정의 재활용 가능 품목과 학교의 재활용 가능 품목은 다를 것이다."
+        },
+        {
+          "no": 2,
+          "text": "시민들은 재활용 가능 품목을 지역별로 계속 확인해야 할 것이다."
+        },
+        {
+          "no": 3,
+          "text": "적절한 경우에는 정원 쓰레기가 음식물 쓰레기와 함께 배출될 수 있을 것이다."
+        },
+        {
+          "no": 4,
+          "text": "종이는 플라스틱, 금속, 유리와 동일한 용기에 함께 배출될 수 있을 것이다."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용일치",
+        "subtype": "실용문 세부정보 일치",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-08",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 8,
+      "booklet": "가책형",
+      "question_type": "목적",
+      "question_subtype": "실용문 목적",
+      "stem": "윗글의 목적으로 가장 적절한 것은?",
+      "passage": "water department https://waterdepartment.com\nWater Rates\nDuring the rainy season, when the city’s water supply is at its peak, residents and commercial businesses will enjoy a low off-peak rate. During the drier months, when demand on the water system is high, rates will increase by about 15 %, to reflect the added cost of supplying water to the city. This seasonal rate will help us meet our greenest city goal of reducing water consumption by 10 %, which has two benefits for all residents:\n▪ Reduce the strain on our existing water system, eliminating the need for costly system upgrades that could lead to higher utility rates.\n▪ Help us live within our water means, ensuring that all residents have access to abundant, safe, clean water, no matter how much the city grows.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "to report problems with water rates"
+        },
+        {
+          "no": 2,
+          "text": "to advertise a lower water rate year-round"
+        },
+        {
+          "no": 3,
+          "text": "to explain the seasonal water rate changes"
+        },
+        {
+          "no": 4,
+          "text": "to justify the need for water system upgrades"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "실용문 목적",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-09",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 9,
+      "booklet": "가책형",
+      "question_type": "어휘",
+      "question_subtype": "문맥상 어휘 의미",
+      "stem": "문맥상 밑줄 친 strain의 의미와 가장 가까운 것은?",
+      "passage": "water department https://waterdepartment.com\nWater Rates\nDuring the rainy season, when the city’s water supply is at its peak, residents and commercial businesses will enjoy a low off-peak rate. During the drier months, when demand on the water system is high, rates will increase by about 15 %, to reflect the added cost of supplying water to the city. This seasonal rate will help us meet our greenest city goal of reducing water consumption by 10 %, which has two benefits for all residents:\n▪ Reduce the strain on our existing water system, eliminating the need for costly system upgrades that could lead to higher utility rates.\n▪ Help us live within our water means, ensuring that all residents have access to abundant, safe, clean water, no matter how much the city grows.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "variety"
+        },
+        {
+          "no": 2,
+          "text": "tendency"
+        },
+        {
+          "no": 3,
+          "text": "pressure"
+        },
+        {
+          "no": 4,
+          "text": "element"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "문맥상 어휘 의미",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-10",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 10,
+      "booklet": "가책형",
+      "question_type": "목적",
+      "question_subtype": "이메일·서신 목적",
+      "stem": "다음 글의 목적으로 가장 적절한 것은?",
+      "passage": "DdLee@cmail.com\njihooo@koogle.com\nMarch 24, 2026\nFeedback on Anniversary Event Proposal\nDear David Lee,\nThank you for your proposal for the 25th anniversary event. Your idea to include eastern and western cultural contents was unique and interesting.\nWe have checked your draft plan of the anniversary event. In my opinion, your proposed venue will not be large enough for the event. Since we expect more guests this year, we will need a bigger venue than last year’s.\nWhat about reserving a larger conference hall instead? If the proposed venue was chosen due to budget constraints, we may be able to adjust our budget accordingly in consultation with the accounting department.\nCould you please send me the revised plan by the end of this month?\nBest regards,\nJiho Kim\nPublic Relations Department",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "to approve the proposed venue for the event"
+        },
+        {
+          "no": 2,
+          "text": "to suggest a more spacious venue for the event"
+        },
+        {
+          "no": 3,
+          "text": "to offer praise for the anniversary proposal"
+        },
+        {
+          "no": 4,
+          "text": "to reject the suggested idea due to budget concerns"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "이메일·서신 목적",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-11",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 11,
+      "booklet": "가책형",
+      "question_type": "내용불일치",
+      "question_subtype": "실용문 세부정보 불일치",
+      "stem": "다음 글의 내용과 일치하지 않는 것은?",
+      "passage": "National Museum of Art\nPlan Your Visit\nAdmission is free. You don't need passes or tickets to enjoy our exhibitions, galleries, events, or guided tours. Some events require pre-registration.\n- Hours Open daily 9:00 a.m. - 7:00 p.m. Closed on December 25 and January 1\n- What to expect Prepare for your visit with information on our amenities, visitor policies, and more.\n- Tours, guides, and maps Download a map or pick one up at any entrance. Join a guided tour or choose your own adventure with self-guided itineraries and audio tours.\n- Accessibility Everyone is welcome at the National Museum of Art, and we commit to making our collection, buildings, and programs accessible to all.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Visitors need to purchase tickets for guided tours."
+        },
+        {
+          "no": 2,
+          "text": "The Museum is closed on Christmas Day and New Year's Day."
+        },
+        {
+          "no": 3,
+          "text": "Maps can be downloaded or picked up at the Museum."
+        },
+        {
+          "no": 4,
+          "text": "The programs offered at the Museum can be enjoyed by everyone."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용불일치",
+        "subtype": "실용문 세부정보 불일치",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-12",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 12,
+      "booklet": "가책형",
+      "question_type": "내용일치",
+      "question_subtype": "실용문 세부정보 일치",
+      "stem": "다음 글에서 The National Energy Cooperation에 대한 내용과 일치하는 것은?",
+      "passage": "NEC https://nec.kr.kr\nThe National Energy Cooperation\nThe National Energy Cooperation works with government institutions, industry, and academia to shape a secure and sustainable energy future in the nation. Its goal is to build a strong energy cooperation system in our country.\nOur Missions\n— Collaborative Efforts: We work with a broad range of national organizations and forums to ensure secure, affordable and sustainable energy systems.\n— Technology Collaboration: Our technology program provides the basis for public and private research partnerships in the nation.\n— Emergency Response: We help ensure a quick and effective response to energy supply disruptions through emergency response measures.\n— Training: We carry out domestic training activities on energy statistics, modeling, technology, and policies for clean energy transitions.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "It aims to establish a solid national energy cooperation system."
+        },
+        {
+          "no": 2,
+          "text": "Its technology program is limited to supporting public research partnerships."
+        },
+        {
+          "no": 3,
+          "text": "Its response to energy supply disruptions focuses on long-term plans instead of immediate action."
+        },
+        {
+          "no": 4,
+          "text": "It provides training activities on energy statistics in other countries."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용일치",
+        "subtype": "실용문 세부정보 일치",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-13",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 13,
+      "booklet": "가책형",
+      "question_type": "문법",
+      "question_subtype": "밑줄 어법 오류 판별",
+      "stem": "밑줄 친 부분 중 어법상 옳지 않은 것을 고르시오.",
+      "passage": "① Regardless of the loaded aesthetic, philological, moral, confessional, and philosophical origins of the term Middle Ages, the period it defines ② is important because it witnessed the emergence of a distinctive European civilization ③ centered in a region ④ where was on the periphery of ancient Mediterranean civilization.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Regardless of the loaded aesthetic, philological, moral, confessional, and philosophical origins of the term Middle Ages, the period it defines"
+        },
+        {
+          "no": 2,
+          "text": "is important because it witnessed the emergence of a distinctive European civilization"
+        },
+        {
+          "no": 3,
+          "text": "centered in a region"
+        },
+        {
+          "no": 4,
+          "text": "where was on the periphery of ancient Mediterranean civilization."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "밑줄 어법 오류 판별",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-14",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 14,
+      "booklet": "가책형",
+      "question_type": "문법",
+      "question_subtype": "밑줄 어법 오류 판별",
+      "stem": "밑줄 친 부분 중 어법상 옳지 않은 것을 고르시오.",
+      "passage": "For many experts, lab-grown meat ① has failed to live up to its promise of replacing traditional meat and ② reining in climate change by reducing greenhouse gases that are emitted from livestock farming. The price tag of the quarter-pound bags of cultivated meat at Huber’s is a testament to how ③ incredibly expensive it is to produce it. “There are enormous scaling challenges between where we are and where we need to get to, and those scaling challenges are not guaranteed ④ to solve,” Mr. Tetrick said.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "has failed to live up to its promise of replacing traditional meat and"
+        },
+        {
+          "no": 2,
+          "text": "reining in climate change by reducing greenhouse gases that are emitted from livestock farming."
+        },
+        {
+          "no": 3,
+          "text": "incredibly expensive it is to produce it."
+        },
+        {
+          "no": 4,
+          "text": "to solve"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "밑줄 어법 오류 판별",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-15",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 15,
+      "booklet": "가책형",
+      "question_type": "주제",
+      "question_subtype": "장문 주제 추론",
+      "stem": "다음 글의 주제로 가장 적절한 것은?",
+      "passage": "“AUV” stands for autonomous underwater vehicle. AUVs are unmanned underwater robots, and as their name suggests, they operate independently of humans. Unlike remotely operated vehicles (ROVs), which are tethered to a service vessel, AUVs have no physical connection to their operator. Rather, AUVs are programmed or controlled by operators who may be on a vessel or even on shore, who tell an AUV where, when, and what should be sampled. AUVs carry a variety of equipment for sampling and surveying such as cameras, sonar, and depth sensors. Unlike ROVs, which transmit video via their tethers almost instantaneously to a control room on a ship, an AUV stores all data, including images and other sensor data, on onboard computers until it can be retrieved after the AUV is recovered at the end of a dive.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "the impact of replacing AUVs with ROVs"
+        },
+        {
+          "no": 2,
+          "text": "the historical overview of unmanned robots"
+        },
+        {
+          "no": 3,
+          "text": "technical challenges in transmitting real-time video from AUVs"
+        },
+        {
+          "no": 4,
+          "text": "characteristics and operational mechanisms of AUVs"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "주제",
+        "subtype": "장문 주제 추론",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-16",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 16,
+      "booklet": "가책형",
+      "question_type": "문장삽입",
+      "question_subtype": "논리·지시어 기반 문장삽입",
+      "stem": "주어진 문장이 들어갈 위치로 가장 적절한 것은?",
+      "passage": "[주어진 문장] But by getting aggressive, they might not only damage their relationships but also miss the chance of growing through constructive feedback.\n\nConflict management can be challenging. When conflict arises, we can often see nature’s fight-or-flight response―either attacking the enemy or running away. ( ① ) The ‘fight’ reaction is when people start to prepare themselves for an argument. ( ② ) The ‘flight’ response involves ignoring the issue altogether. ( ③ ) People suppress their feelings, hide disagreements and pretend that everything is fine when it is not. ( ④ ) However, the conflict remains unresolved and the problem gets worse.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "①"
+        },
+        {
+          "no": 2,
+          "text": "②"
+        },
+        {
+          "no": 3,
+          "text": "③"
+        },
+        {
+          "no": 4,
+          "text": "④"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "문장삽입",
+        "subtype": "논리·지시어 기반 문장삽입",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-17",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 17,
+      "booklet": "가책형",
+      "question_type": "무관한 문장",
+      "question_subtype": "문단 흐름상 무관문장",
+      "stem": "다음 글의 흐름상 어색한 문장은?",
+      "passage": "Better known as Gen Z, this generation was born between 1997 and 2012. They began entering the workforce around 2020.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Having grown up amid the Great Recession and the pandemic, they are cynical and it is coloring their view of work."
+        },
+        {
+          "no": 2,
+          "text": "Perhaps, the most telling trend to date is conscious unbossing or the practice of avoiding management roles."
+        },
+        {
+          "no": 3,
+          "text": "Since these young workers have a strong desire to supervise others, they are eager to work hard to get promoted."
+        },
+        {
+          "no": 4,
+          "text": "More than half of Gen Z workers surveyed by a research team said they don’t want to be managers. Clearly, Gen Z workers are shunning traditional career paths and norms that society has accepted for ages."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "무관한 문장",
+        "subtype": "문단 흐름상 무관문장",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-18",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 18,
+      "booklet": "가책형",
+      "question_type": "순서배열",
+      "question_subtype": "단락 순서 배열",
+      "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+      "passage": "Let’s consider what happens when you engage in a single task like cooking dinner.\n(A) This network includes areas of your brain that are involved in executive function, or the ability to plan and carry out goal-oriented behavior.\n(B) From the moment you decide what to make, different regions of your brain, collectively referred to as the cognitive control network, collaborate to make it happen.\n(C) Together they create a mental model of the job at hand and what you need to accomplish it. Your brain might do this by drawing on both external and internal information, like ingredients in your fridge or your memory of the recipe.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "(B) － (A) － (C)"
+        },
+        {
+          "no": 2,
+          "text": "(B) － (C) － (A)"
+        },
+        {
+          "no": 3,
+          "text": "(C) － (A) － (B)"
+        },
+        {
+          "no": 4,
+          "text": "(C) － (B) － (A)"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "순서배열",
+        "subtype": "단락 순서 배열",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-19",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 19,
+      "booklet": "가책형",
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "From AI crafting emails, to AI systems recommending TV shows and even helping diagnose disease, the presence of machine intelligence in everyday life is no longer science fiction. And yet, for all the promises of speed, accuracy and optimization, there’s a lingering discomfort. Some people love using AI tools. Others feel anxious, suspicious, even betrayed by them. Why? The answer isn’t just about how AI works. It’s about how we work. We don’t understand it, so we don’t trust it. Human beings are more likely to trust systems they understand. Traditional tools feel familiar: you turn a key, and a car starts. You press a button, and a lift arrives. But many AI systems operate as black boxes: you type something in, and a decision appears. The logic in between is __________. Psychologically, this is unnerving. We like to see cause and effect, and we like being able to interrogate decisions. When we can’t, we feel disempowered.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "measured"
+        },
+        {
+          "no": 2,
+          "text": "hidden"
+        },
+        {
+          "no": 3,
+          "text": "highly explicit"
+        },
+        {
+          "no": 4,
+          "text": "readily translated"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-national-english-20",
+      "source_kind": "official",
+      "exam": "국가직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 20,
+      "booklet": "가책형",
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "_______________________________________________. If we increase our speed on most tasks, we generally lose accuracy; to increase precision, we must slow down. If a successful business expands, it is likely to suffer a decline in the informality and access to the boss that may have been a large part of its initial success. Human beings are blessed with unsurpassed intelligence, but biologists tell us that getting the large brains responsible for that intelligence through the narrow birth canal requires that we be born prematurely and that we suffer an unusually long infancy of uncommon helplessness as a result.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "We must be careful in small matters as well as in great ones"
+        },
+        {
+          "no": 2,
+          "text": "Life is full of unexpected happy moments"
+        },
+        {
+          "no": 3,
+          "text": "If you really want something, you will find a way"
+        },
+        {
+          "no": 4,
+          "text": "For every benefit gained, there is usually some cost"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "2026",
+        "exam_series": "국가직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-01",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 1,
+      "booklet": "D책형",
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Unfortunately, the survey results show that children’s health is ____________ due to overconsumption of fast food.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "deteriorating"
+        },
+        {
+          "no": 2,
+          "text": "improving"
+        },
+        {
+          "no": 3,
+          "text": "recovering"
+        },
+        {
+          "no": 4,
+          "text": "advancing"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-02",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 2,
+      "booklet": "D책형",
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "I suggest that you discuss this matter ____________ if you don’t want many people to know about it.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "discreetly"
+        },
+        {
+          "no": 2,
+          "text": "publicly"
+        },
+        {
+          "no": 3,
+          "text": "loudly"
+        },
+        {
+          "no": 4,
+          "text": "outwardly"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-03",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 3,
+      "booklet": "D책형",
+      "question_type": "문법",
+      "question_subtype": "문장완성형 어법",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "A small plaque _____________ from mammoth ivory, dating from 30,000 BCE, is thought to have been carved by prehistoric humans to represent the constellation Orion.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "makes"
+        },
+        {
+          "no": 2,
+          "text": "made"
+        },
+        {
+          "no": 3,
+          "text": "to make"
+        },
+        {
+          "no": 4,
+          "text": "was made"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "문장완성형 어법",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-04",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 4,
+      "booklet": "D책형",
+      "question_type": "생활영어",
+      "question_subtype": "메신저 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "James Mayer: Hello. We’d like to reserve a pick-up service from the airport. (10:11 am)\nMinji Kim: Hi! How many are in your group? (10:12 am)\nJames Mayer: 8. I think we’ll need a large van. (10:13 am)\nMinji Kim: ______________? (10:13 am)\nJames Mayer: Riverside Hotel. Is it far from the airport? (10:15 am)\nMinji Kim: No, it’s only a 5-minute drive. (10:15 am)\nJames Mayer: Great! Can you pick us up tomorrow at 10 am? Gate 7. (10:17 am)\nMinji Kim: Sure! See you tomorrow. (10:17 am)",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Do you need a smaller car"
+        },
+        {
+          "no": 2,
+          "text": "Where is your group headed"
+        },
+        {
+          "no": 3,
+          "text": "How long are you staying in Korea"
+        },
+        {
+          "no": 4,
+          "text": "When will you pick up your luggage"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "메신저 대화 완성",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-05",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 5,
+      "booklet": "D책형",
+      "question_type": "생활영어",
+      "question_subtype": "일상 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "A: Hello, emergency services.\nB: My friend broke his arm while skateboarding! There are no taxis around.\nA: Please tell me your exact location.\nB: We’re in front of the main entrance of city hall.\nA: I’m sending an ambulance to your location.\nB: _______________________________________________?\nA: The nearest ambulance has already been dispatched, so it should arrive within a few minutes.\nB: Thank you so much.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Will there be a specialist available"
+        },
+        {
+          "no": 2,
+          "text": "Does my friend need his identification card"
+        },
+        {
+          "no": 3,
+          "text": "Do you charge for taking an ambulance"
+        },
+        {
+          "no": 4,
+          "text": "How long will it take for the ambulance to get here"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "일상 대화 완성",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-06",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 6,
+      "booklet": "D책형",
+      "question_type": "제목",
+      "question_subtype": "실용문 제목 추론",
+      "stem": "(A)에 들어갈 윗글의 제목으로 가장 적절한 것은?",
+      "passage": "NoRatVctr - https://noratvectors.com\nHOME WHAT WE DO COOPERATION NEWS CONTACT\n(A)\nThe Vector Control Program inspects and treats disease vectors from rats. (Vectors are living organisms that can transfer diseases to people.)\nProcess for our rat program:\n- Make a service request through 311.\n- Our team will come to your property to do an assessment.\n- If you see active signs (droppings, hairs, tracks) and you wish to have the property treated, we will ask you to sign a Release of Liability form for us to service your property.\n- You will be placed in our rotation for one recommended treatment each month.\nWhen does Springfield Public Health not treat for rats?\nRequirements for our rat program:\n- No dog waste\n- No bird seed\n- No overgrown yards\n- No trash/debris\nThe program only treats outdoor areas. If you have rats inside your home or garage, please contact your property owner or a licensed exterminator.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "The Spread of Vectors in Homes"
+        },
+        {
+          "no": 2,
+          "text": "How to Identify Vectors on Your Own"
+        },
+        {
+          "no": 3,
+          "text": "Becoming a Licensed Rat Exterminator"
+        },
+        {
+          "no": 4,
+          "text": "Springfield’s Vector Control Service"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "제목",
+        "subtype": "실용문 제목 추론",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-07",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 7,
+      "booklet": "D책형",
+      "question_type": "내용일치",
+      "question_subtype": "실용문 세부정보 일치",
+      "stem": "윗글에 제시된 프로그램의 내용과 일치하는 것은?",
+      "passage": "The Vector Control Program inspects and treats disease vectors from rats. (Vectors are living organisms that can transfer diseases to people.)\nProcess for our rat program:\n· Make a service request through 311.\n· Our team will come to your property to do an assessment.\n· If you see active signs (droppings, hairs, tracks) and you wish to have the property treated, we will ask you to sign a Release of Liability form for us to service your property.\n· You will be placed in our rotation for one recommended treatment each month.\nWhen does Springfield Public Health not treat for rats?\nRequirements for our rat program:\n· No dog waste\n· No bird seed\n· No overgrown yards\n· No trash/debris\nThe program only treats outdoor areas. If you have rats inside your home or garage, please contact your property owner or a licensed exterminator.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "서비스 신청 시 별도의 평가 절차가 필요하지 않다."
+        },
+        {
+          "no": 2,
+          "text": "서비스를 신청한 집에 매주 2회 방문한다."
+        },
+        {
+          "no": 3,
+          "text": "개 배설물이 있는 경우 쥐를 처리해 주지 않는다."
+        },
+        {
+          "no": 4,
+          "text": "집 안에 있는 쥐도 처리해 준다."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용일치",
+        "subtype": "실용문 세부정보 일치",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-08",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 8,
+      "booklet": "D책형",
+      "question_type": "목적",
+      "question_subtype": "실용문 목적",
+      "stem": "윗글의 목적으로 가장 적절한 것은?",
+      "passage": "HHWnever https://hhwnever.com\nHousehold Hazardous Waste\nLeftover household products that can catch fire or explode under certain circumstances are considered household hazardous waste (HHW). Although it depends on your local solid waste agency or recycling facility, some examples include pesticides, paints, light bulbs, batteries, and nail polish. These products require special care when you dispose of them. HHW may be dangerous to people and bad for the environment if they are poured down the drain, dumped on the ground, or thrown out with regular trash.\nWhat you can do:\n▪ Try to reduce your purchases of these products, and look for alternative, non-hazardous products.\n▪ When you need to dispose of these products, look for special collection events in your community or permanent collection centers.\n▪ If you have to dispose of HHW, first check with your local waste management agency to learn what rules apply in your community.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "to promote the safe disposal of HHW"
+        },
+        {
+          "no": 2,
+          "text": "to show how HHW is managed at collection centers"
+        },
+        {
+          "no": 3,
+          "text": "to inform how to distinguish HHW from regular trash"
+        },
+        {
+          "no": 4,
+          "text": "to introduce local agencies dealing with HHW"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "실용문 목적",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-09",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 9,
+      "booklet": "D책형",
+      "question_type": "어휘",
+      "question_subtype": "문맥상 어휘 의미",
+      "stem": "문맥상 밑줄 친 regular의 의미와 가장 가까운 것은?",
+      "passage": "HHWnever https://hhwnever.com\nHousehold Hazardous Waste\nLeftover household products that can catch fire or explode under certain circumstances are considered household hazardous waste (HHW). Although it depends on your local solid waste agency or recycling facility, some examples include pesticides, paints, light bulbs, batteries, and nail polish. These products require special care when you dispose of them. HHW may be dangerous to people and bad for the environment if they are poured down the drain, dumped on the ground, or thrown out with regular trash.\nWhat you can do:\n▪ Try to reduce your purchases of these products, and look for alternative, non-hazardous products.\n▪ When you need to dispose of these products, look for special collection events in your community or permanent collection centers.\n▪ If you have to dispose of HHW, first check with your local waste management agency to learn what rules apply in your community.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "recyclable"
+        },
+        {
+          "no": 2,
+          "text": "regional"
+        },
+        {
+          "no": 3,
+          "text": "ordinary"
+        },
+        {
+          "no": 4,
+          "text": "burnable"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "문맥상 어휘 의미",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-10",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 10,
+      "booklet": "D책형",
+      "question_type": "목적",
+      "question_subtype": "이메일·서신 목적",
+      "stem": "다음 글의 목적으로 가장 적절한 것은?",
+      "passage": "dirpvlibrary@cgmail.com\nmtsmith@cgmail.com\nMay 20, 2026\nResearch project on local communities\nDear Director of Pennville Library,\nI hope this email finds you well. I am currently working on a research project on developing local communities and believe the resources available at your library would greatly benefit my work. It is my understanding that using the library facilities requires proper authorization, and I would be more than happy to provide any documentation or information required to obtain this authorization. I would also be willing to comply with any rules and regulations that come with using the library facilities.\nI would greatly appreciate it if you could grant me permission to use the library facilities. I look forward to hearing from you soon.\nThank you for your time and consideration.\nSincerely,\nMatt Smith",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "도서관 자료를 사용할 수 있는 권한을 요청하려고"
+        },
+        {
+          "no": 2,
+          "text": "연구 자료 분석 방법에 관해 도움을 요청하려고"
+        },
+        {
+          "no": 3,
+          "text": "도서관 대출 자료의 반납일 연장을 요청하려고"
+        },
+        {
+          "no": 4,
+          "text": "연구 자료 수집 방법에 관해 문의하려고"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "이메일·서신 목적",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-11",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 11,
+      "booklet": "D책형",
+      "question_type": "내용불일치",
+      "question_subtype": "실용문 세부정보 불일치",
+      "stem": "다음 글의 Volunteer Program에 대한 내용과 일치하지 않는 것은?",
+      "passage": "Kingston National Park — Volunteer Program\nAre you passionate about connecting with visitors to Kingston National Park? Join us as a tour guide or visitor services host. Volunteering as a tour guide can be a rewarding experience, both personally and for the visitors you’ll welcome. You’ll connect with them to share the beauty and importance of our national park.\nYour role includes:\n- Warmly greeting and assisting visitors\n- Leading or supporting guided tours\nWhether you prefer regular commitments or occasional volunteering during weekends, school holidays or special events, we have opportunities to suit your availability. We provide comprehensive support, including first aid training, guiding resources and a uniform.\nTo sign up, please visit our website (www.goktnp.org) and complete the application form. Join Kingston National Park today!",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "자원봉사자는 방문객을 환영하는 역할을 한다."
+        },
+        {
+          "no": 2,
+          "text": "자원봉사자는 정기적으로 활동할 수 있다."
+        },
+        {
+          "no": 3,
+          "text": "자원봉사 신청 전 응급처치 교육을 받아야 한다."
+        },
+        {
+          "no": 4,
+          "text": "자원봉사 신청은 온라인으로 해야 한다."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용불일치",
+        "subtype": "실용문 세부정보 불일치",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-12",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 12,
+      "booklet": "D책형",
+      "question_type": "내용불일치",
+      "question_subtype": "실용문 세부정보 불일치",
+      "stem": "다음 글의 내용과 일치하지 않는 것은?",
+      "passage": "ChemBioPhys Campus — Construction Projects\nWe’re enhancing our campuses with new facilities and collaborations to advance energy systems research and development.\nOur construction and renovation projects will enable more cross-disciplinary research and partnership opportunities and new ways to scale up global technologies for the marketplace.\nConstruction began in January 2026 and is anticipated to be completed in 2027.\nHere’s what our neighbors can expect:\n- Construction will take place 7:00 a.m.–3:30 p.m. Monday–Friday. There may be occasional work on evenings or weekends due to unexpected circumstances.\n- There are no anticipated road closures in the community.\n- There are no anticipated impacts to utilities (water, gas, electricity) in the surrounding neighborhoods.\n- Expect increased worker vehicle traffic via the east entrance along West Parkway, with peak activity 6:00 a.m.–7:30 a.m. and 3:30 p.m.–4:00 p.m.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "The construction projects will expand research collaborations among different disciplines."
+        },
+        {
+          "no": 2,
+          "text": "The construction schedule may be adjusted when necessary."
+        },
+        {
+          "no": 3,
+          "text": "The construction is not expected to affect utilities in the nearby neighborhoods."
+        },
+        {
+          "no": 4,
+          "text": "The traffic via the east entrance along West Parkway will increase only in the morning."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용불일치",
+        "subtype": "실용문 세부정보 불일치",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-13",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 13,
+      "booklet": "D책형",
+      "question_type": "문법",
+      "question_subtype": "밑줄 어법 오류 판별",
+      "stem": "밑줄 친 부분 중 어법상 옳지 않은 것을 고르시오.",
+      "passage": "Personality typing is a system of categorizing people ① depending on how they think and act in certain situations―but there are clear differences between different personality type systems and what they can tell you about yourself. The Myers and Briggs personality system and the Enneagram of Personality are two leading personality typing systems ② that are used around the world. Both systems help people ③ gains a better insight into their career possibilities, the dynamics of their relationships, the working patterns of their employees and even their own thought patterns. Some personality typologists prefer ④ to use one system over the other but the two systems are often used together. Each has their own strengths and weaknesses.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "depending on how they think and act in certain situations―but there are clear differences between different personality type systems and what they can tell you about yourself."
+        },
+        {
+          "no": 2,
+          "text": "that are used around the world. Both systems help people"
+        },
+        {
+          "no": 3,
+          "text": "gains a better insight into their career possibilities, the dynamics of their relationships, the working patterns of their employees and even their own thought patterns."
+        },
+        {
+          "no": 4,
+          "text": "to use one system over the other but the two systems are often used together. Each has their own strengths and weaknesses."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "밑줄 어법 오류 판별",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-14",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 14,
+      "booklet": "D책형",
+      "question_type": "문법",
+      "question_subtype": "밑줄 어법 오류 판별",
+      "stem": "밑줄 친 부분 중 어법상 옳지 않은 것을 고르시오.",
+      "passage": "Moltbook is a site ① where the AI agents―bots built by humans―can post and interact with each other. It is designed to look like Reddit, ② with subreddits on different topics and upvoting*. On 2 February the platform stated it had more than 1.5 million AI agents signed up to the service. Humans are allowed, but only ③ as observers. Moltbook was developed in the wake of Moltbot, a free and open-source AI bot that can act as an automated agent for users―doing the mundane tasks assigned to it such as reading, summarising and responding to emails, organising a calendar or ④ book a table at a restaurant.\n* upvoting: ‘좋아요’ 누르기",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "where the AI agents―bots built by humans―can post and interact with each other."
+        },
+        {
+          "no": 2,
+          "text": "with subreddits on different topics and upvoting*."
+        },
+        {
+          "no": 3,
+          "text": "as observers."
+        },
+        {
+          "no": 4,
+          "text": "book a table at a restaurant."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "밑줄 어법 오류 판별",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-15",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 15,
+      "booklet": "D책형",
+      "question_type": "주제",
+      "question_subtype": "장문 주제 추론",
+      "stem": "다음 글의 주제로 가장 적절한 것은?",
+      "passage": "Giraffes may all look identical to us. But none has exactly the same markings―and certain patterns, especially large, round patches, can boost their chances of survival before they turn 4 months old. Biologists can’t decide why giraffes evolved patches. David Lee at the Nature Institute in South Carolina and his colleagues examined 258 wild baby Masai giraffes in Tanzania for clues to the impact of patches on the animals. They found that calves with fewer, larger spots had a 17 percent higher chance of survival than those with more, smaller spots. They also found that those with more round spots had a 27 percent higher survival rate than those with elliptical* spots.\n* elliptical: 타원형의",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "the unique ways to raise baby giraffes in Tanzania"
+        },
+        {
+          "no": 2,
+          "text": "different survival rates of baby giraffes by region"
+        },
+        {
+          "no": 3,
+          "text": "the relationship between baby giraffes’ spots and survival rates"
+        },
+        {
+          "no": 4,
+          "text": "scientific methods to conduct research on giraffes’ calves"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "주제",
+        "subtype": "장문 주제 추론",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-16",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 16,
+      "booklet": "D책형",
+      "question_type": "순서배열",
+      "question_subtype": "단락 순서 배열",
+      "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+      "passage": "In the face of significant education policy challenges such as emerging skills shortages and the need for teaching and learning innovation, schools are seeking ways to enhance school effectiveness.\n(A) By assisting teachers to better understand student learning processes and education policies, schools can improve teacher effectiveness and address the looming teacher shortage resulting from retiring baby-boomers and staff who leave when their term contracts end.\n(B) Schools should then effectively and efficiently convey this vital information to teachers in a way that maintains the teaching quality.\n(C) To survive these shortages, schools must put processes in place before teachers leave and their pedagogical knowledge leaves with them. Because of the ageing workforce, it is critical to have effective succession planning in place to capture this knowledge.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "(A) － (B) － (C)"
+        },
+        {
+          "no": 2,
+          "text": "(A) － (C) － (B)"
+        },
+        {
+          "no": 3,
+          "text": "(B) － (C) － (A)"
+        },
+        {
+          "no": 4,
+          "text": "(B) － (A) － (C)"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "순서배열",
+        "subtype": "단락 순서 배열",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-17",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 17,
+      "booklet": "D책형",
+      "question_type": "문장삽입",
+      "question_subtype": "논리·지시어 기반 문장삽입",
+      "stem": "주어진 문장이 들어갈 위치로 가장 적절한 것은?",
+      "passage": "[주어진 문장] The gap probably had more to do with each school’s resources than with a student’s daily ration of chocolate cereal.\n\nWe’ve all heard that kids who eat breakfast do better in school. ( ① ) It makes sense; it’s hard to focus on an empty stomach. ( ② ) But despite their best attempts, researchers haven’t been able to pinpoint why breakfast aids learning—if that’s even the case. ( ③ ) A study of elementary school students found that, in some schools, kids behaved better after they ate breakfast; in other schools, they acted worse. ( ④ ) Students at well-equipped schools behave better regardless of their diet.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "①"
+        },
+        {
+          "no": 2,
+          "text": "②"
+        },
+        {
+          "no": 3,
+          "text": "③"
+        },
+        {
+          "no": 4,
+          "text": "④"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "문장삽입",
+        "subtype": "논리·지시어 기반 문장삽입",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-18",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 18,
+      "booklet": "D책형",
+      "question_type": "무관한 문장",
+      "question_subtype": "문단 흐름상 무관문장",
+      "stem": "다음 글의 흐름상 어색한 문장은?",
+      "passage": "Films, like literary works, are powerful instruments of education.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "On a simpler level, English language movies can be used in classrooms as a vehicle for teaching the English language."
+        },
+        {
+          "no": 2,
+          "text": "However, the animated film Future Galaxy deals with social issues from a historical perspective."
+        },
+        {
+          "no": 3,
+          "text": "But on a higher level, movies can be used as prisms through which one can learn how to understand, analyze and “read” complex aspects of the world humans have constructed and deconstructed in diverse issues in cultural, social, political, and economic spheres."
+        },
+        {
+          "no": 4,
+          "text": "Perhaps not most, but many Hollywood movies can be an insightful source to teach not only American culture, but also socio-economic-political-historical facets in content-based classes."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "무관한 문장",
+        "subtype": "문단 흐름상 무관문장",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-19",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 19,
+      "booklet": "D책형",
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Recently, it has been demonstrated in a series of ingenious experiments that we even perceive colors through __________________________________________. There are radical variations in the way languages carve up the spectrum of visible light; for example, green and blue are distinct colors in English but are considered shades of the same color in many languages. And it turns out that the colors that our language routinely obliges us to treat as distinct can refine our purely visual sensitivity to certain color differences in reality, so that our brains are trained to exaggerate the distance between shades of color if these have different names in our language. As strange as it may sound, our experience of a Chagall painting actually depends to some extent on whether our language has a word for blue.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "the reflection of visible light"
+        },
+        {
+          "no": 2,
+          "text": "the comparison of various shades"
+        },
+        {
+          "no": 3,
+          "text": "the lens of our mother tongue"
+        },
+        {
+          "no": 4,
+          "text": "communication among diverse language speakers"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "2026-local-english-20",
+      "source_kind": "official",
+      "exam": "지방직 9급",
+      "year": 2026,
+      "subject": "영어",
+      "question_no": 20,
+      "booklet": "D책형",
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Most of us put a lot of stock in what scientists tell us because we know that scientists reach their conclusions by gathering and analyzing facts. If someone asked you why you believe that smoking is bad and jogging is good, or that the earth is round and the galaxy is flat, you would point to the facts. You might need to explain that you do not personally know the facts to which you are pointing, but that you do know that at some time in the past, a bunch of very earnest people in white lab coats went out and watched the world, wrote down what they looked into, analyzed what they wrote down, and then told the rest of us what to believe. Scientists are credible because they draw conclusions from _____________, and ever since the empiricists trumped the dogmatists* and became the kings of ancient Greek medicine, westerners have had a special reverence for conclusions that are based on things they can see.\n* dogmatist: 교조주의자",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "intuition"
+        },
+        {
+          "no": 2,
+          "text": "inspiration"
+        },
+        {
+          "no": 3,
+          "text": "observation"
+        },
+        {
+          "no": 4,
+          "text": "speculation"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "2026",
+        "exam_series": "지방직 9급",
+        "source": "official"
+      }
+    },
+    {
+      "id": "gen-stage13-vocab-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 1,
+      "booklet": null,
+      "question_type": "어휘",
+      "question_subtype": "단문 빈칸 어휘",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "The city planted trees along busy roads to ___________ the effects of extreme summer heat and provide more shade for pedestrians.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "intensify"
+        },
+        {
+          "no": 2,
+          "text": "mitigate"
+        },
+        {
+          "no": 3,
+          "text": "overlook"
+        },
+        {
+          "no": 4,
+          "text": "postpone"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "어휘",
+        "subtype": "단문 빈칸 어휘",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-grammar-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 2,
+      "booklet": null,
+      "question_type": "문법",
+      "question_subtype": "문장완성형 어법",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "The report, ___________ by an independent research team, found that commuters were more likely to use public transportation when real-time arrival information was available.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "conducted"
+        },
+        {
+          "no": 2,
+          "text": "conducting"
+        },
+        {
+          "no": 3,
+          "text": "was conducted"
+        },
+        {
+          "no": 4,
+          "text": "conduct"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "문법",
+        "subtype": "문장완성형 어법",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-conv-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 3,
+      "booklet": null,
+      "question_type": "생활영어",
+      "question_subtype": "메신저 대화 완성",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "Mina (2:08 pm): Hi, Daniel. Are you still coming to the volunteer orientation tomorrow?\nDaniel (2:09 pm): Yes. I just realized I don't know which building it's in.\nMina (2:10 pm): It's in the Community Center.\nDaniel (2:10 pm): There are two entrances there. ______________________________?\nMina (2:11 pm): Use the east entrance. The meeting room is right across from it.\nDaniel (2:12 pm): Great. I'll be there a little before 9.\nMina (2:12 pm): Perfect. See you tomorrow!",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "How many people signed up for the program"
+        },
+        {
+          "no": 2,
+          "text": "Which entrance should I use"
+        },
+        {
+          "no": 3,
+          "text": "Why was the orientation moved to tomorrow"
+        },
+        {
+          "no": 4,
+          "text": "Can I volunteer at another center instead"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "생활영어",
+        "subtype": "메신저 대화 완성",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-title-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 4,
+      "booklet": null,
+      "question_type": "제목",
+      "question_subtype": "실용문 제목 추론",
+      "stem": "다음 글의 제목으로 가장 적절한 것은?",
+      "passage": "Riverside Public Library\nBeginning Monday, the library's main entrance will be closed for three weeks while the front steps are repaired. Visitors should enter through the east-side door next to the bicycle racks. The east entrance is wheelchair accessible, and signs will guide visitors from the parking lot. Book returns will remain available at the outdoor drop box, and all regular library services will continue during construction. Delivery vehicles must use the service entrance behind the building between 7 a.m. and 9 a.m. The children's reading event on Saturdays will take place as scheduled in the second-floor activity room. We appreciate your patience while these safety improvements are completed.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "New Weekend Programs at Riverside Library"
+        },
+        {
+          "no": 2,
+          "text": "Temporary Changes to Library Entrance Access"
+        },
+        {
+          "no": 3,
+          "text": "How to Apply for a Library Card"
+        },
+        {
+          "no": 4,
+          "text": "Expansion of the Library Parking Area"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "제목",
+        "subtype": "실용문 제목 추론",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-purpose-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 5,
+      "booklet": null,
+      "question_type": "목적",
+      "question_subtype": "이메일·서신 목적",
+      "stem": "다음 글의 목적으로 가장 적절한 것은?",
+      "passage": "Subject: Request to Adjust Workshop Reservation\n\nDear Ms. Parker,\n\nThank you for confirming our reservation for the small conference room on October 18. Since then, registration for our community workshop has increased from 24 to 41 participants. The current room can hold only 30 people, so it will no longer meet our needs. I noticed on the center's website that the main hall is still available that afternoon. If possible, could you change our reservation from the small conference room to the main hall while keeping the same date and time? We understand that the rental fee may be different and are prepared to pay the additional charge.\n\nPlease let me know whether the change can be made.\n\nBest regards,\nHelen Cho",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "to confirm the workshop's current room reservation"
+        },
+        {
+          "no": 2,
+          "text": "to ask for a reduction in the rental fee"
+        },
+        {
+          "no": 3,
+          "text": "to request a larger room for a scheduled workshop"
+        },
+        {
+          "no": 4,
+          "text": "to report the increased registration for the workshop"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "목적",
+        "subtype": "이메일·서신 목적",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-match-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 6,
+      "booklet": null,
+      "question_type": "내용일치",
+      "question_subtype": "실용문 세부정보 일치",
+      "stem": "다음 글의 내용과 일치하는 것은?",
+      "passage": "Greenway Nature Center — Saturday Bird Walk\n\nJoin our naturalists for a guided bird walk on May 16 from 7:30 a.m. to 9:00 a.m. The program is open to visitors aged 12 and older. Participants should meet at the north parking lot ten minutes before the walk begins. Binoculars are recommended but not required; a limited number can be borrowed at no charge. The walk will take place on an unpaved trail, so comfortable walking shoes are advised. Registration is required because the group is limited to 18 participants. In case of heavy rain, the walk will be canceled and registered participants will receive an email by 6:30 a.m. that morning.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Participants of all ages may join the bird walk."
+        },
+        {
+          "no": 2,
+          "text": "Every participant must bring a personal pair of binoculars."
+        },
+        {
+          "no": 3,
+          "text": "The group can include no more than 18 participants."
+        },
+        {
+          "no": 4,
+          "text": "A cancellation notice will be sent the night before the walk."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용일치",
+        "subtype": "실용문 세부정보 일치",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-mismatch-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 7,
+      "booklet": null,
+      "question_type": "내용불일치",
+      "question_subtype": "실용문 세부정보 불일치",
+      "stem": "다음 글의 내용과 일치하지 않는 것은?",
+      "passage": "City Repair Café\nBring small household items that need simple repairs and work with volunteer fixers to give them a second life. The next Repair Café will be held on August 8 from 1 p.m. to 5 p.m. at Hillview Community Hall. Visitors may bring one item per person, including lamps, small kitchen appliances, clothing, or wooden objects. For safety reasons, volunteers cannot repair microwave ovens, gas-powered equipment, or items that contain fuel. The service is free for all visitors, but replacement parts must be paid for by the owner if new parts are needed. Reservations are encouraged, although walk-in visitors will also be accepted if space is available.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Each visitor may bring only one item for repair."
+        },
+        {
+          "no": 2,
+          "text": "Volunteers will not repair equipment that contains fuel."
+        },
+        {
+          "no": 3,
+          "text": "Owners may have to pay for replacement parts."
+        },
+        {
+          "no": 4,
+          "text": "Only visitors with advance reservations can receive repair help."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": true
+      },
+      "tags": {
+        "type": "내용불일치",
+        "subtype": "실용문 세부정보 불일치",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-topic-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 8,
+      "booklet": null,
+      "question_type": "주제",
+      "question_subtype": "장문 주제 추론",
+      "stem": "다음 글의 주제로 가장 적절한 것은?",
+      "passage": "People often assume that adding more lanes to a crowded road will permanently reduce traffic. At first, the new space may indeed make driving faster. Over time, however, some people who previously traveled at different hours, used public transportation, or avoided the route altogether begin to drive on the expanded road. New businesses and housing may also develop around the easier route, creating additional trips. As a result, traffic can gradually return to levels similar to those before the expansion. Transportation researchers call this pattern induced demand. The idea does not mean that road improvements never have value, but it does show why increasing road capacity alone may fail to provide a lasting solution to congestion.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "how road expansion can influence nearby business and housing development"
+        },
+        {
+          "no": 2,
+          "text": "why some travelers shift from public transportation to driving"
+        },
+        {
+          "no": 3,
+          "text": "how increased road capacity can generate additional traffic demand"
+        },
+        {
+          "no": 4,
+          "text": "why new development is the main cause of congestion after road expansion"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "주제",
+        "subtype": "장문 주제 추론",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-insert-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 9,
+      "booklet": null,
+      "question_type": "문장삽입",
+      "question_subtype": "논리·지시어 기반 문장삽입",
+      "stem": "주어진 문장이 들어갈 위치로 가장 적절한 것은?",
+      "passage": "Many students reread the same page several times because the material begins to feel familiar. ( ① ) Familiarity, however, is not the same as being able to recall information without looking at the page. ( ② ) A more effective approach is to close the book and try to state the main ideas from memory, even if the attempt feels difficult. ( ③ ) The act of searching for the information forces the brain to reconstruct what was learned rather than simply recognize it. ( ④ ) For this reason, short retrieval attempts can be more useful than another round of passive rereading.",
+      "given_sentence": "That small effort, however, makes the memory easier to retrieve later.",
+      "options": [
+        {
+          "no": 1,
+          "text": "①"
+        },
+        {
+          "no": 2,
+          "text": "②"
+        },
+        {
+          "no": 3,
+          "text": "③"
+        },
+        {
+          "no": 4,
+          "text": "④"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": true,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "문장삽입",
+        "subtype": "논리·지시어 기반 문장삽입",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-irrelevant-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 10,
+      "booklet": null,
+      "question_type": "무관한 문장",
+      "question_subtype": "문단 흐름상 무관문장",
+      "stem": "다음 글의 흐름상 어색한 문장은?",
+      "passage": "Urban trees can reduce heat in densely built neighborhoods, but their benefits depend greatly on where they are planted throughout the hottest summer afternoons.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "Trees placed near sidewalks and building entrances can provide shade exactly where pedestrians experience the most heat."
+        },
+        {
+          "no": 2,
+          "text": "Clusters of trees can also cool nearby air through the release of water from their leaves."
+        },
+        {
+          "no": 3,
+          "text": "Cities often plant several tree species rather than relying on a single species, which can reduce the damage caused by pests or disease."
+        },
+        {
+          "no": 4,
+          "text": "For this reason, cities often gain more cooling benefit by targeting hot, heavily used spaces than by planting the same number of trees without considering location."
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "무관한 문장",
+        "subtype": "문단 흐름상 무관문장",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-order-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 11,
+      "booklet": null,
+      "question_type": "순서배열",
+      "question_subtype": "단락 순서 배열",
+      "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+      "passage": "A local history museum recently began asking residents across the surrounding county to help identify people and places in thousands of old photographs.\n\n(A) These descriptions are then checked by museum staff and added to the digital archive, where future researchers can search them by name or location.\n\n(B) Volunteers view scanned photographs online and submit details they recognize, such as a street name, a shop, or a family member.\n\n(C) As a result, images that once had little more than a date attached to them can become useful records of the community’s social history.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "(A) － (B) － (C)"
+        },
+        {
+          "no": 2,
+          "text": "(B) － (A) － (C)"
+        },
+        {
+          "no": 3,
+          "text": "(B) － (C) － (A)"
+        },
+        {
+          "no": 4,
+          "text": "(C) － (B) － (A)"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "순서배열",
+        "subtype": "단락 순서 배열",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    },
+    {
+      "id": "gen-stage13-blank-01",
+      "source_kind": "generated",
+      "exam": "기출 유사문제",
+      "year": null,
+      "subject": "영어",
+      "question_no": 12,
+      "booklet": null,
+      "question_type": "빈칸",
+      "question_subtype": "장문 빈칸 추론",
+      "stem": "밑줄 친 부분에 들어갈 말로 가장 적절한 것을 고르시오.",
+      "passage": "When people choose among many similar products, they often expect that more options will help them find exactly what they want. Yet a large number of alternatives can also make comparison exhausting. Each additional option introduces more features, prices, and possible trade-offs to consider. The burden is not simply that there is more information to read. People must also decide which differences actually matter to them and which can be ignored. They may begin to worry that another choice would have been slightly better, even after they have made a reasonable decision. In some situations, this uncertainty leads them to delay choosing altogether. Research on consumer decision-making therefore suggests that ________________________________________________. This does not mean that people should have no choice. Rather, a manageable set of meaningful alternatives can preserve freedom while reducing the mental effort required to compare every possibility.",
+      "given_sentence": null,
+      "options": [
+        {
+          "no": 1,
+          "text": "consumers make better choices when they compare every available alternative"
+        },
+        {
+          "no": 2,
+          "text": "reducing excessive choice can sometimes improve the decision process"
+        },
+        {
+          "no": 3,
+          "text": "the best decision usually requires attention to every difference among products"
+        },
+        {
+          "no": 4,
+          "text": "more alternatives generally reduce uncertainty after a purchase is made"
+        }
+      ],
+      "display": {
+        "has_passage": true,
+        "has_given_sentence": false,
+        "option_count": 4,
+        "supports_confidence": true,
+        "supports_statement_judgment": false
+      },
+      "tags": {
+        "type": "빈칸",
+        "subtype": "장문 빈칸 추론",
+        "year": "generated",
+        "exam_series": "2025-2026 스타일 모델",
+        "source": "generated"
+      }
+    }
+  ]
+}

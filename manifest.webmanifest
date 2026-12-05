@@ -1,0 +1,24 @@
+{
+  "name": "9급 영어 기출 분석 학습기",
+  "short_name": "9급영어",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0f172a",
+  "lang": "ko",
+  "description": "2025·2026 국가직·지방직 9급 영어 기출 및 학습데이터 분석 PWA",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
